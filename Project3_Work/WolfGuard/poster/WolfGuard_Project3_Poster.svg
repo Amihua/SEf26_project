@@ -90,19 +90,22 @@
   <rect x="280" y="173" width="496" height="296" rx="12" class="card"/>
   <text x="292" y="191" class="eyebrow">BEFORE / AFTER — REAL APP CAPTURES, SYNTHETIC DATA</text>
   <rect x="284" y="197" width="240" height="112" rx="9" fill="#ffffff" stroke="#52698d" stroke-width="2"/>
-  <image x="284" y="197" width="240" height="112" preserveAspectRatio="xMidYMid meet"
+  <!-- Crop to the status card instead of shrinking the full browser viewport. -->
+  <image x="284" y="197" width="345.6" height="243.36" preserveAspectRatio="none"
          clip-path="url(#shotA)" xlink:href="../evidence/media/m4_rehearsal.png"/>
   <text x="291" y="304" class="tiny strong">BEFORE REPAIR · blocked 1 · unknown 1</text>
   <rect x="532" y="197" width="240" height="112" rx="9" fill="#ffffff" stroke="#2ec4b6" stroke-width="2"/>
-  <image x="532" y="197" width="240" height="112" preserveAspectRatio="xMidYMid meet"
+  <image x="532" y="197" width="345.6" height="243.36" preserveAspectRatio="none"
          clip-path="url(#shotB)" xlink:href="../evidence/media/m4_rehearsal_after_apply.png"/>
   <text x="539" y="304" class="tiny strong">AFTER APPLY · blocked 0 · unknown 0</text>
   <rect x="284" y="333" width="240" height="112" rx="9" fill="#ffffff" stroke="#ffd166" stroke-width="2"/>
-  <image x="284" y="333" width="240" height="112" preserveAspectRatio="xMidYMid meet"
+  <!-- Focus on the self-paid explanation and the following blocked finding. -->
+  <image x="134" y="220.5" width="540" height="380.25" preserveAspectRatio="none"
          clip-path="url(#shotC)" xlink:href="../evidence/media/m1_report.png"/>
   <text x="291" y="461" class="tiny strong">M1 · full-basket explanations and evidence</text>
   <rect x="532" y="333" width="240" height="112" rx="9" fill="#ffffff" stroke="#00b4d8" stroke-width="2"/>
-  <image x="532" y="333" width="240" height="112" preserveAspectRatio="xMidYMid meet"
+  <!-- Focus on the replacement dialog and its honest evidence label. -->
+  <image x="412" y="327" width="480" height="237.75" preserveAspectRatio="none"
          clip-path="url(#shotD)" xlink:href="../evidence/media/m3_catalog_candidate.png"/>
   <text x="539" y="461" class="tiny strong">M3 · exact UPC; package evidence stays unknown</text>
 

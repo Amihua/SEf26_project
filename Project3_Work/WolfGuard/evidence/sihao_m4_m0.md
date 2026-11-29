@@ -128,12 +128,13 @@ properties and checks:
 - one page, US Letter landscape (`792.737 × 612.737` points);
 - Group 7 and all four member names;
 - mission, stakeholders, tech stack, Before/Now/Future milestones, four real
-  app captures, exact test/M0 evidence, limitations, and both repository URLs;
+  app captures cropped to readable feature close-ups, exact test/M0 evidence,
+  limitations, and both repository URLs;
 - repository, public Issues forum, and 3:45 walkthrough QR codes, each with its
   printed URL;
 - all three codes decoded successfully both from the generated assets and from
   a 200-DPI raster of the final PDF;
-- SHA-256: `54c43d23f24e35e56a54c7a1f1ea4555c90e444141b6f33397620423d3e0b8e3`.
+- SHA-256: `f48a0b75be29c35099fa5bdb5502a85798bfee5a2dbac505d3861773916b3300`.
 
 ## Flutter verification
 
