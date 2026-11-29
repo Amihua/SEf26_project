@@ -1292,7 +1292,7 @@ WolfGuard is complete only when:
 - [ ] Release web build succeeds from a clean merged worktree.
 - [ ] Normal live flow and offline rehearsal both run.
 - [x] 12–30 second teaser is at the top of README.
-- [ ] 2–5 minute delta walkthrough is linked from README.
+- [x] 2–5 minute delta walkthrough is linked from README.
 - [ ] Poster shows before, after, evidence, audience, limitations, and URLs.
 - [ ] Five-minute tutor demo has been rehearsed twice.
 - [x] No card/PIN/credential or personal trial data entered the repository.

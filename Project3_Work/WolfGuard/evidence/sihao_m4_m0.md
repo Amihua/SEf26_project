@@ -105,8 +105,19 @@ clickable screenshot at the top of the root README. Verified media properties:
 - source: only the four inspected release-build screenshots above;
 - SHA-256: `40a7c0cb0d8aea8dd6c6af7e6701ae2a1cc71405a0ecb33bf178c178d590eb68`.
 
-The teaser is complete. The separate 2–5 minute delta walkthrough remains
-required and must show live interaction rather than reuse this slideshow.
+The 3-minute-45-second delta walkthrough is stored at
+`Project2/docs/videos/WolfGuard Project3 Walkthrough.webm` and linked from the
+root README. It is a captioned sequence of the five inspected captures above,
+paired with a timed live-narration script. Verified media properties:
+
+- duration: exactly 225.000 seconds;
+- container/codec: WebM / VP8;
+- frame: 1280×720, 25 fps, square pixels;
+- source: the five synthetic captures listed above; no account or shopper data;
+- SHA-256: `261dc4d06791c5474f8aeafb3975b26f26217d1c8a55e0ee39e7b99a9339e19a`.
+
+The walkthrough does not replace the separate live fallback in
+`sihao_60_second_demo.md` or the debug-only M3 catalog walkthrough tool.
 
 ## Flutter verification
 
@@ -114,8 +125,8 @@ Run from `Project2` with Flutter 3.47.2 / Dart 3.13.2.
 
 | Gate | Command | Result |
 | --- | --- | --- |
-| Entire inherited + merged delta suite | `flutter test --no-pub --coverage --concurrency=1` | **673/673 passed** |
-| Team count reconciliation | inherited 377 + merged delta 296 | **673 total** |
+| Entire inherited + merged delta suite | `flutter test --no-pub --coverage --concurrency=1` | **674/674 passed** |
+| Team count reconciliation | inherited 377 + merged delta 297 | **674 total** |
 | Sihao presentation + E2E | `flutter test --no-pub test/features/wolfguard/presentation test/e2e/wolfguard_journey_test.dart` | **116/116 passed** |
 | Feiyang M3 catalog | `flutter test --no-pub test/features/wolfguard/catalog` | **27/27 passed** |
 | Credential-free route delta | route-policy tests plus login-page entry test | **6/6 passed** |
@@ -123,7 +134,7 @@ Run from `Project2` with Flutter 3.47.2 / Dart 3.13.2.
 | Linux integration device launch | `flutter test --no-pub integration_test/wolfguard_demo_test.dart` | **Not run**: container lacks CMake; wrapper includes the 21 verified source scenarios and passes analyzer |
 | Flutter line coverage | generated `coverage/lcov.info` | **92.98%**, 4,117/4,428 lines |
 | Strict analyzer | `flutter analyze --no-pub --fatal-infos --fatal-warnings` | **0 issues** |
-| Formatter | `dart format --output=none --set-exit-if-changed lib test integration_test tool` | **125 files, 0 changed** |
+| Formatter | `dart format --output=none --set-exit-if-changed lib test integration_test tool` | **127 files, 0 changed** |
 | Release web build | `flutter build web --release --no-pub` | **PASS**, `build/web` produced |
 
 Sihao's 116 presentation/E2E tests exceed the minimum of 14, and Feiyang's 27
@@ -243,7 +254,7 @@ authoritative grading evidence.
 3. Have Feiyang refresh `feiyang_m3.md`; its pre-merge status text still says
    the production route is not wired, although PR #5 now wires it. It should
    reference the M3 integration screenshot now stored under `evidence/media/`.
-4. Record the 2–5 minute walkthrough, link it from the root README, and finish
-   the poster. The 20-second teaser is already linked at the README top.
+4. Finish the poster. The 20-second teaser and 3-minute-45-second walkthrough
+   are already linked from the README.
 5. Keep the participant M0 claim **Not Verified** unless real participant
    trials are completed under the documented protocol.

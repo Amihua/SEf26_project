@@ -144,11 +144,12 @@ does not guarantee acceptance at the register.
 ### Project 3 — WolfGuard
 
 - [Teaser — 20 seconds](Project2/docs/videos/WolfGuard%20Project3%20Teaser.webm)
-- Feature walkthrough — recording pending; the required 2–5 minute delta video
-  will be linked here before submission.
+- [Feature walkthrough — 3 minutes, 45 seconds](Project2/docs/videos/WolfGuard%20Project3%20Walkthrough.webm)
 
-The teaser is assembled only from the verified release-build rehearsal
-screenshots and contains no credentials or shopper data. The
+Both Project 3 videos use inspected app captures and contain no credentials or
+shopper data. The walkthrough has a timed
+[operator narration](Project3_Work/WolfGuard/evidence/walkthrough_narration.md).
+The
 [60-second operator runbook](Project3_Work/WolfGuard/evidence/sihao_60_second_demo.md)
 provides the deterministic live-demo fallback.
 
