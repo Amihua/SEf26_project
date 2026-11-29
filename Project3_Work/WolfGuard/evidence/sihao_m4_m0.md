@@ -7,6 +7,7 @@ Shared M1/M2 integration base: `d2005dd`
 Shared M3 integration merge: `588866d`
 Verified implementation parent: `3e37aba`
 Visual evidence commit: `59ab801`
+Teaser commit: `fcfaec3`
 Final merge SHA: record after integration into the team default branch
 
 ## Honest status
@@ -31,15 +32,15 @@ Feiyang's M3 are merged into this branch. Therefore:
 - the concrete replacement path is verified with fake Firestore through
   search, preview, cancel, retry, apply, and recalculation; separate
   production-composition tests verify the repaired checkout handoff to QR;
-- the deterministic 60-second operator runbook and synthetic M1/M2/M4
-  screenshots are committed under `evidence/media/`;
+- the deterministic 60-second operator runbook, synthetic M1/M2/M4
+  screenshots, and 20-second Project 3 teaser are committed;
 - M0-WG synthetic fixtures verify the instrument only; participant outcome
   claim is **Not Verified**.
 
 Describe this branch as containing all four integrated milestone
 implementations. Do not describe the Project 3 release as complete until this
-branch is merged to the default branch and the required release videos and
-poster are recorded.
+branch is merged to the default branch and the required walkthrough and poster
+are recorded.
 
 ## Implemented M4 delta
 
@@ -83,8 +84,23 @@ contain no credentials or shopper data:
 | [`m4_rehearsal_after_apply.png`](media/m4_rehearsal_after_apply.png) | M4 recalculation to zero blocked and zero unknown units after explicit apply |
 
 These screenshots prove the deterministic M1/M2/M4 presentation path. They do
-not replace the still-required M3 catalog screenshot or the final teaser and
-walkthrough videos.
+not replace the still-required M3 catalog screenshot or the final walkthrough
+video.
+
+## Release media
+
+The 20-second teaser is stored at
+`Project2/docs/videos/WolfGuard Project3 Teaser.webm` and linked through a
+clickable screenshot at the top of the root README. Verified media properties:
+
+- duration: exactly 20.000 seconds;
+- container/codec: WebM / VP8;
+- frame: 1280×720, 25 fps, square pixels;
+- source: only the four inspected release-build screenshots above;
+- SHA-256: `40a7c0cb0d8aea8dd6c6af7e6701ae2a1cc71405a0ecb33bf178c178d590eb68`.
+
+The teaser is complete. The separate 2–5 minute delta walkthrough remains
+required and must show live interaction rather than reuse this slideshow.
 
 ## Flutter verification
 
@@ -197,6 +213,7 @@ messages:
 37. `717f399` — selected domain candidate to M2 repair bridge
 38. `0f92253` — optional M3 production composition seam
 39. `3e37aba` — credential-free deterministic rehearsal entry
+40. `fcfaec3` — 20-second Project 3 teaser and README entry
 
 Feiyang's concrete catalog implementation and production wiring arrived in PR
 #5; its merge commit is `588866d`. The owned capability commits and evidence
@@ -220,7 +237,7 @@ authoritative grading evidence.
    the production route is not wired, although PR #5 now wires it.
 4. Have Feiyang record the remaining M3 catalog screenshot or clip. M1, M2,
    and M4 synthetic screenshots are already stored under `evidence/media/`.
-5. Record the 12–30 second teaser and 2–5 minute walkthrough, link both videos
-   from the root README, and finish the poster.
+5. Record the 2–5 minute walkthrough, link it from the root README, and finish
+   the poster. The 20-second teaser is already linked at the README top.
 6. Keep the participant M0 claim **Not Verified** unless real participant
    trials are completed under the documented protocol.
