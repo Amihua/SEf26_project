@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="11in" height="8.5in" viewBox="0 0 1056 816">
+  <defs>
+    <style>
+      .title { font-family: 'DejaVu Sans', sans-serif; font-size: 38px; font-weight: 800; fill: #ffffff; }
+      .tagline { font-family: 'DejaVu Sans', sans-serif; font-size: 18px; font-weight: 600; fill: #b9f3ff; }
+      .eyebrow { font-family: 'DejaVu Sans', sans-serif; font-size: 10px; font-weight: 700; fill: #ffd166; letter-spacing: 1.1px; }
+      .section { font-family: 'DejaVu Sans', sans-serif; font-size: 12.5px; font-weight: 800; fill: #ffffff; }
+      .body { font-family: 'DejaVu Sans', sans-serif; font-size: 8.2px; fill: #e7edf7; }
+      .small { font-family: 'DejaVu Sans', sans-serif; font-size: 7.3px; fill: #cbd6e5; }
+      .tiny { font-family: 'DejaVu Sans', sans-serif; font-size: 5.8px; fill: #b8c5d8; }
+      .strong { font-weight: 700; fill: #ffffff; }
+      .mono { font-family: 'DejaVu Sans Mono', monospace; font-size: 7.5px; fill: #d8ffe7; }
+      .metric { font-family: 'DejaVu Sans', sans-serif; font-size: 16px; font-weight: 800; fill: #ffffff; }
+      .card { fill: #172540; stroke: #314669; stroke-width: 1.2; }
+      .rule { stroke: #365276; stroke-width: 1; }
+    </style>
+    <clipPath id="shotA"><rect x="284" y="177" width="240" height="132" rx="9"/></clipPath>
+    <clipPath id="shotB"><rect x="532" y="177" width="240" height="132" rx="9"/></clipPath>
+    <clipPath id="shotC"><rect x="284" y="333" width="240" height="132" rx="9"/></clipPath>
+    <clipPath id="shotD"><rect x="532" y="333" width="240" height="132" rx="9"/></clipPath>
+  </defs>
+
+  <rect width="1056" height="816" fill="#091426"/>
+  <rect x="0" y="0" width="1056" height="96" fill="#d90429"/>
+  <rect x="0" y="88" width="1056" height="8" fill="#00b4d8"/>
+
+  <text x="24" y="23" class="eyebrow">CSC 510 · PROJECT 3 · MAINTAIN · GROUP 7</text>
+  <text x="24" y="66" class="title">WOLFGUARD</text>
+  <text x="340" y="63" class="tagline">Fix the basket before the register.</text>
+  <text x="1032" y="27" text-anchor="end" class="body strong">Andy · Wenbo · Feiyang · Sihao</text>
+  <text x="1032" y="47" text-anchor="end" class="small">A four-milestone extension of inherited WolfBite</text>
+  <text x="1032" y="66" text-anchor="end" class="small">Flutter · Dart · Firebase · fake Firestore evidence harnesses</text>
+
+  <!-- Left column -->
+  <rect x="20" y="110" width="246" height="140" rx="12" class="card"/>
+  <text x="34" y="133" class="section">WHY · WHAT · SO WHAT</text>
+  <line x1="34" y1="141" x2="252" y2="141" class="rule"/>
+  <text x="34" y="158" class="body">
+    <tspan x="34" dy="0">Checkout failures are stressful and often explain</tspan>
+    <tspan x="34" dy="14">nothing. WolfGuard extends WolfBite with a</tspan>
+    <tspan x="34" dy="14">whole-basket preflight, confirmed repairs,</tspan>
+    <tspan x="34" dy="14">evidence-safe APL replacements, and a guarded</tspan>
+    <tspan x="34" dy="14">QR handoff—so WIC shoppers can resolve conflicts</tspan>
+    <tspan x="34" dy="14">before the register without turning unknown</tspan>
+    <tspan x="34" dy="14">evidence into an approval claim.</tspan>
+  </text>
+
+  <rect x="20" y="260" width="246" height="186" rx="12" class="card"/>
+  <text x="34" y="283" class="section">WHO BENEFITS</text>
+  <line x1="34" y1="291" x2="252" y2="291" class="rule"/>
+  <circle cx="39" cy="313" r="5" fill="#2ec4b6"/><text x="51" y="317" class="body strong">WIC shoppers</text>
+  <text x="51" y="331" class="small">Fewer surprises; concrete, conservative next steps.</text>
+  <circle cx="39" cy="352" r="5" fill="#00b4d8"/><text x="51" y="356" class="body strong">Store staff</text>
+  <text x="51" y="370" class="small">Clearer exception context before checkout pressure.</text>
+  <circle cx="39" cy="391" r="5" fill="#ffd166"/><text x="51" y="395" class="body strong">Program and data stewards</text>
+  <text x="51" y="409" class="small">Eligibility evidence stays sourced and uncertainty visible.</text>
+  <circle cx="39" cy="421" r="5" fill="#ff6b6b"/><text x="51" y="425" class="body strong">Maintainers</text>
+  <text x="51" y="439" class="small">Auditable delta, frozen ports, and owner-separated tests.</text>
+
+  <rect x="20" y="456" width="246" height="157" rx="12" class="card"/>
+  <text x="34" y="479" class="section">STACK WITH A REASON</text>
+  <line x1="34" y1="487" x2="252" y2="487" class="rule"/>
+  <rect x="34" y="500" width="98" height="31" rx="8" fill="#075985"/>
+  <path d="M43 515 l10 -10 l7 7 l-10 10 z M53 522 l7 -7 l8 8 h-10 z" fill="#7dd3fc"/>
+  <text x="76" y="519" class="body strong">Flutter UI</text>
+  <rect x="142" y="500" width="98" height="31" rx="8" fill="#124e78"/>
+  <circle cx="157" cy="515" r="9" fill="#40c4ff"/><text x="153" y="519" class="body strong">D</text>
+  <text x="174" y="519" class="body strong">Dart logic</text>
+  <rect x="34" y="540" width="98" height="31" rx="8" fill="#5b3b00"/>
+  <path d="M45 525" fill="none"/><path d="M47 562 l8 -16 l8 16 z" fill="#ffca28"/>
+  <text x="70" y="559" class="body strong">Firebase</text>
+  <rect x="142" y="540" width="98" height="31" rx="8" fill="#14532d"/>
+  <path d="M151 563 h18 M154 558 h12 M157 553 h6" stroke="#86efac" stroke-width="3"/>
+  <text x="174" y="559" class="body strong">CI gates</text>
+  <text x="34" y="590" class="small">Select this project to learn safe adapters, immutable</text>
+  <text x="34" y="603" class="small">domain models, test seams, and evidence-aware UI.</text>
+
+  <!-- Center column -->
+  <rect x="280" y="110" width="496" height="55" rx="12" class="card"/>
+  <text x="294" y="132" class="section">ONE EXTENSION PIPELINE</text>
+  <text x="294" y="152" class="small strong">AppState</text>
+  <text x="350" y="152" class="small">→</text><text x="370" y="152" class="small strong">M1 Analyze</text>
+  <text x="438" y="152" class="small">→</text><text x="458" y="152" class="small strong">M3 Candidate</text>
+  <text x="540" y="152" class="small">→</text><text x="560" y="152" class="small strong">M2 Preview / Apply</text>
+  <text x="660" y="152" class="small">→</text><text x="680" y="152" class="small strong">M4 UI → inherited QR</text>
+
+  <rect x="280" y="173" width="496" height="296" rx="12" class="card"/>
+  <text x="292" y="191" class="eyebrow">BEFORE / AFTER — REAL APP CAPTURES, SYNTHETIC DATA</text>
+  <rect x="284" y="197" width="240" height="112" rx="9" fill="#ffffff" stroke="#52698d" stroke-width="2"/>
+  <!-- Crop to the status card instead of shrinking the full browser viewport. -->
+  <image x="284" y="197" width="345.6" height="243.36" preserveAspectRatio="none"
+         clip-path="url(#shotA)" xlink:href="../evidence/media/m4_rehearsal.png"/>
+  <text x="291" y="304" class="tiny strong">BEFORE REPAIR · blocked 1 · unknown 1</text>
+  <rect x="532" y="197" width="240" height="112" rx="9" fill="#ffffff" stroke="#2ec4b6" stroke-width="2"/>
+  <image x="532" y="197" width="345.6" height="243.36" preserveAspectRatio="none"
+         clip-path="url(#shotB)" xlink:href="../evidence/media/m4_rehearsal_after_apply.png"/>
+  <text x="539" y="304" class="tiny strong">AFTER APPLY · blocked 0 · unknown 0</text>
+  <rect x="284" y="333" width="240" height="112" rx="9" fill="#ffffff" stroke="#ffd166" stroke-width="2"/>
+  <!-- Focus on the self-paid explanation and the following blocked finding. -->
+  <image x="134" y="220.5" width="540" height="380.25" preserveAspectRatio="none"
+         clip-path="url(#shotC)" xlink:href="../evidence/media/m1_report.png"/>
+  <text x="291" y="461" class="tiny strong">M1 · full-basket explanations and evidence</text>
+  <rect x="532" y="333" width="240" height="112" rx="9" fill="#ffffff" stroke="#00b4d8" stroke-width="2"/>
+  <!-- Focus on the replacement dialog and its honest evidence label. -->
+  <image x="412" y="327" width="480" height="237.75" preserveAspectRatio="none"
+         clip-path="url(#shotD)" xlink:href="../evidence/media/m3_catalog_candidate.png"/>
+  <text x="539" y="461" class="tiny strong">M3 · exact UPC; package evidence stays unknown</text>
+
+  <rect x="280" y="479" width="496" height="134" rx="12" fill="#07111f" stroke="#2ec4b6" stroke-width="1.3"/>
+  <text x="294" y="503" class="section">ENGINEERING EVIDENCE — SHOWN, NOT PROMISED</text>
+  <text x="294" y="523" class="mono">$ flutter test --no-pub --coverage --concurrency=1</text>
+  <text x="294" y="541" class="mono">01:51 +674: All tests passed!</text>
+  <text x="294" y="559" class="mono">coverage: LH=4117  LF=4428  → 92.98%</text>
+  <text x="294" y="577" class="mono">flutter analyze: No issues found · web release build: PASS</text>
+  <text x="294" y="596" class="small">Inherited M0: 13/13 · M0-WG: 42/42 · fixture: 60% → 80% (+20 pp)</text>
+  <text x="762" y="609" text-anchor="end" class="tiny strong">Participant outcome: NOT VERIFIED</text>
+
+  <!-- Right column -->
+  <rect x="790" y="110" width="246" height="146" rx="12" class="card"/>
+  <text x="804" y="133" class="section">BEFORE · INHERITED</text>
+  <line x1="804" y1="141" x2="1022" y2="141" class="rule"/>
+  <text x="804" y="162" class="body">01 · Imported NC APL lookup</text>
+  <text x="804" y="183" class="body">02 · Basket + demo allowances</text>
+  <text x="804" y="204" class="body">03 · Nutrition + item checkout help</text>
+  <text x="804" y="225" class="body">04 · 377 Flutter tests; M0 13/13</text>
+  <text x="804" y="246" class="tiny">Fork point: 7b55bf1 · old behavior preserved</text>
+
+  <rect x="790" y="266" width="246" height="184" rx="12" fill="#173952" stroke="#00b4d8" stroke-width="1.4"/>
+  <text x="804" y="289" class="section">NOW · FOUR MAJOR MILESTONES</text>
+  <line x1="804" y1="297" x2="1022" y2="297" class="rule"/>
+  <text x="804" y="318" class="body"><tspan class="strong">M1</tspan> · Whole-basket preflight</text>
+  <text x="804" y="339" class="body"><tspan class="strong">M2</tspan> · Preview / cancel / atomic apply</text>
+  <text x="804" y="360" class="body"><tspan class="strong">M3</tspan> · Evidence-safe APL replacements</text>
+  <text x="804" y="381" class="body"><tspan class="strong">M4</tspan> · Public rehearsal + safe handoff</text>
+  <text x="804" y="408" class="metric">674 / 674</text>
+  <text x="906" y="405" class="small strong">Flutter tests passing</text>
+  <text x="804" y="433" class="small">297-test delta · 92.98% coverage · analyzer 0</text>
+
+  <rect x="790" y="460" width="246" height="153" rx="12" class="card"/>
+  <text x="804" y="483" class="section">FUTURE · NEXT VALIDATED STEP</text>
+  <line x1="804" y1="491" x2="1022" y2="491" class="rule"/>
+  <text x="804" y="512" class="body">01 · Consented participant pilot</text>
+  <text x="804" y="533" class="body">02 · Verified package-size source</text>
+  <text x="804" y="554" class="body">03 · Retailer / agency validation</text>
+  <text x="804" y="575" class="body">04 · Localized accessible guidance</text>
+  <text x="804" y="597" class="tiny">Kill signal: no participant improvement or unsafe certainty.</text>
+
+  <!-- QR footer -->
+  <rect x="20" y="626" width="1016" height="170" rx="14" fill="#111f36" stroke="#314669" stroke-width="1.2"/>
+  <text x="34" y="648" class="section">SCAN THE RECEIPTS</text>
+  <text x="214" y="648" class="small">Every QR has its URL printed below. The walkthrough opens from the merged `main` branch.</text>
+
+  <image x="48" y="660" width="84" height="84" xlink:href="assets/qr_repo.png"/>
+  <text x="144" y="681" class="body strong">REPOSITORY</text>
+  <text x="144" y="699" class="tiny">https://github.com/Amihua/</text>
+  <text x="144" y="711" class="tiny">SEf26_project</text>
+
+  <image x="371" y="660" width="84" height="84" xlink:href="assets/qr_forum.png"/>
+  <text x="467" y="681" class="body strong">DISCUSSION / ISSUES</text>
+  <text x="467" y="699" class="tiny">https://github.com/Amihua/</text>
+  <text x="467" y="711" class="tiny">SEf26_project/issues</text>
+
+  <image x="694" y="660" width="84" height="84" xlink:href="assets/qr_walkthrough.png"/>
+  <text x="790" y="681" class="body strong">3:45 FEATURE WALKTHROUGH</text>
+  <text x="790" y="699" class="tiny">https://github.com/Amihua/SEf26_project/blob/main/</text>
+  <text x="790" y="711" class="tiny">Project2/docs/videos/WolfGuard%20Project3%20Walkthrough.webm</text>
+
+  <line x1="34" y1="756" x2="1022" y2="756" class="rule"/>
+  <text x="34" y="775" class="tiny">Inherited Project 2: https://github.com/closeabigaile/SEf26_project</text>
+  <text x="1022" y="775" text-anchor="end" class="tiny">Fork / Project 3: https://github.com/Amihua/SEf26_project</text>
+  <text x="528" y="790" text-anchor="middle" class="tiny">Prototype only: not an official WIC balance, eligibility decision, or retailer acceptance guarantee.</text>
+</svg>

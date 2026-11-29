@@ -36,6 +36,11 @@ void main() {
       expect(find.text('Password'), findsOneWidget);
       expect(find.text('Sign In'), findsOneWidget);
       expect(find.text('Create account'), findsOneWidget);
+      expect(find.text('Try WolfGuard rehearsal'), findsOneWidget);
+      expect(
+        find.text('Synthetic data only · no account required'),
+        findsOneWidget,
+      );
       expect(find.byIcon(Icons.email_outlined), findsOneWidget);
       expect(find.byIcon(Icons.lock_outline), findsOneWidget);
     });
@@ -92,6 +97,24 @@ void main() {
       // 3. Verify navigation
       verify(mockGoRouter.go('/signup')).called(1);
     });
+
+    testWidgets(
+      'opens the synthetic rehearsal without submitting credentials',
+      (tester) async {
+        await tester.pumpWidget(createWidgetWithMocks());
+
+        await tester.tap(find.text('Try WolfGuard rehearsal'));
+        await tester.pumpAndSettle();
+
+        verify(mockGoRouter.go('/wolfguard-rehearsal')).called(1);
+        verifyNever(
+          mockAuth.signInWithEmailAndPassword(
+            email: anyNamed('email'),
+            password: anyNamed('password'),
+          ),
+        );
+      },
+    );
   });
 
   // --- Group 2: Tests for Login Logic ---

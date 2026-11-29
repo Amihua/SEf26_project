@@ -1,36 +1,47 @@
 # Sihao M4 + M0 Engineering Evidence
 
-Evidence date: 2026-11-26 (America/New_York)  
-Branch: `Sihao`  
-Inherited fork point: `7b55bf1`  
-Verified implementation parent: `ffb8741`
+Evidence date: 2026-11-29 (America/New_York)
+Branch: `Sihao`
+Inherited fork point: `7b55bf1`
+Shared M1/M2 integration base: `d2005dd`
+Shared M3 integration merge: `588866d`
+Verified implementation parent: `3e37aba`
+Visual evidence commit: `59ab801`
+Teaser commit: `fcfaec3`
+M3 catalog walkthrough commit: `1272729`
 Final merge SHA: record after integration into the team default branch
 
 ## Honest status
 
-Sihao's presentation, evaluation, inherited-screen integration seam, and
-offline rehearsal work are implemented and tested. The current repository has
-no Andy/Wenbo/Feiyang branches or shared WolfGuard domain, analyzer, planner,
-applier, or catalog ports. Therefore:
+Sihao's presentation, evaluation, normal basket-route integration, and offline
+rehearsal work are implemented and tested. Andy's M1, Wenbo's M2, and
+Feiyang's M3 are merged into this branch. Therefore:
 
 - the UI is verified against injected fake ports and immutable view data;
-- the full fake-port basket journey is verified offline;
-- `BasketScreen` contains a verified optional WolfGuard panel and safe checkout
-  handoff that preserves the inherited QR destination;
-- the real app exposes a deterministic, clearly labeled offline rehearsal from
-  the basket screen without Firebase or `AppState` dependencies;
-- production injection from `AppState` and the shared WolfGuard implementation
-  remains pending because those team-owned contracts are not present;
-- the final production rehearsal driver cannot use the shared analyzer/planner
-  until those contracts exist;
-- the deterministic 60-second operator runbook is committed, but the required
-  screenshot/clip has not yet been recorded;
+- the normal `/basket` route now reads exact-UPCs through inherited
+  `AplService`, snapshots live `AppState`, runs M1, and renders the result;
+- M2 preview and atomic apply are wired through Wenbo's planner/applier, with
+  stale, unsupported, and persistence failures preserved;
+- the real route blocks an unknown basket before QR and preserves inherited QR
+  navigation after a confirmed repair;
+- the default offline rehearsal uses the same M1 analyzer, M2 planner, M2
+  applier, and presentation mapper as the live basket while keeping all state
+  isolated;
+- the normal route constructs Feiyang's concrete `AplCandidateProvider`, maps
+  exact-UPC candidates without inventing package evidence, and passes only the
+  selected domain candidate into Wenbo's planner;
+- the concrete replacement path is verified with fake Firestore through
+  search, preview, cancel, retry, apply, and recalculation; separate
+  production-composition tests verify the repaired checkout handoff to QR;
+- the deterministic 60-second operator runbook, synthetic M1/M2/M3/M4
+  screenshots, and 20-second Project 3 teaser are committed;
 - M0-WG synthetic fixtures verify the instrument only; participant outcome
   claim is **Not Verified**.
 
-Do not describe this branch alone as connected to the production WolfGuard
-engine. Its inherited-screen seam and offline rehearsal are integrated; its
-live production data adapter is not.
+Describe this branch as containing all four integrated milestone
+implementations. Do not describe the Project 3 release as complete until this
+branch is merged to the default branch and the required walkthrough and poster
+are recorded.
 
 ## Implemented M4 delta
 
@@ -39,22 +50,91 @@ live production data adapter is not.
 | Readiness states | Empty, loading, ready, attention, error; covered/self-paid/blocked/unknown counts; semantic status | Verified |
 | Detailed report | Aggregate counts, stable line keys, item status, issues, evidence, next step, actions | Verified |
 | Repair confirmation | Before/after preview, explicit apply, cancel no-op, repeated-tap lock, stale/unsupported/persistence errors | Verified |
-| Candidate search | Loading, empty, unavailable/retry, exact UPC selection, same-category vs verified package evidence | Verified |
-| Live recalculation | Listens to injected basket changes; rejects stale async results; detaches listener on dispose | Verified with fake source |
-| Safe checkout | Reviewed basket proceeds; risky/error states require review; explicit limitation acknowledgement; cancel no-op | Verified with injected navigation callback |
-| Rehearsal UI | Clearly labeled synthetic, isolated driver, report/repair/apply/retry flow | Verified with fake driver and built-in deterministic fixture |
-| Full journey | Analyze → report → candidate → preview → apply → recalculate → checkout, plus cancel journey | Verified offline E2E |
+| Candidate search UI | Loading, empty, unavailable/retry, exact UPC selection, same-category vs exact package-match evidence | Verified with concrete M3 provider through production composition |
+| Live recalculation | Exact-UPCs through inherited APL, immutable AppState snapshot, M1 analysis, stale async rejection, listener disposal | Verified on production route |
+| Safe checkout | Unknown basket blocked before QR; repaired basket reaches inherited QR; acknowledgement and cancel remain available | Verified on production route |
+| Rehearsal UI | Clearly labeled synthetic; real M1/M2 analyzer/planner/applier; report/preview/apply/retry; AppState isolation | Verified |
+| Full M1/M2/M3/M4 journey | Live AppState → report → catalog candidate → preview → atomic apply → recalculate → inherited QR | Verified by combined concrete-provider and production-checkout tests; no single test is claimed to cover every step |
+| Replacement journey | Exact APL UPC → UI selection → M2 preview → cancel/retry/apply → recalculate | Verified with concrete `AplCandidateProvider` and fake Firestore |
 | Inherited BasketScreen/QR wiring | Optional live panel and guarded checkout preserve the existing QR route; omitted integration preserves inherited behavior | Verified |
-| Default app rehearsal entry | Basket-screen shield opens an isolated four-state synthetic scenario and two-action repair flow | Verified |
-| Real AppState/domain adapter | Requires shared M1/M2/M3 contracts | Pending integration |
-| Production shared-logic rehearsal driver | Requires shared analyzer/planner contracts | Pending integration |
+| Credential-free rehearsal entry | Login-page action and `/wolfguard-rehearsal` open an isolated four-state scenario without credentials; shopper-data routes remain protected | Verified |
+| Signed-in rehearsal entry | Basket-screen shield opens the same isolated scenario using shared M1/M2 logic | Verified |
+| Real AppState/domain adapter | M1 report source, M2 repair coordinator, concrete M3 callbacks | Verified |
+| Production shared-logic rehearsal driver | Same M1 analyzer, M2 planner/applier, and mapper as normal basket | Verified |
 
 Feature source is under `Project2/lib/features/wolfguard/presentation/`, with a
-narrow optional composition seam in the inherited `basket_screen.dart`. E2E
-coverage remains isolated under `Project2/test/e2e/` and
-`Project2/integration_test/`. Inherited basket tile and state logic was not
-restructured. No Andy engine/domain, Wenbo repair/state, or Feiyang
-catalog/service file was edited.
+narrow optional composition seam in inherited `basket_screen.dart` and one
+route target change in `app_router.dart`. E2E coverage remains isolated under
+`Project2/test/e2e/` and `Project2/integration_test/`. Inherited basket tile and
+state logic was not restructured. Sihao's integration tranche did not edit
+Andy's domain/engine, Wenbo's repair/AppState, or Feiyang's catalog/service
+files. Feiyang's PR #5 included the reviewed `app_router.dart` wiring as the
+documented ownership exception.
+
+## Visual evidence
+
+The first four files below were captured from the release web build through
+the public deterministic rehearsal route. The M3 image was captured from the
+debug-only `tool/wolfguard_m3_walkthrough.dart` entry, which runs the concrete
+`AplCandidateProvider` and inherited `AplService` against fake Firestore. All
+five are visibly labeled synthetic and contain no credentials or shopper data:
+
+| Artifact | Visible claim |
+| --- | --- |
+| [`m4_rehearsal.png`](media/m4_rehearsal.png) | M4 public rehearsal plus covered, self-paid, blocked, and unknown states |
+| [`m1_report.png`](media/m1_report.png) | M1 whole-basket report, per-line explanations, and explicit package evidence |
+| [`m2_repair_preview.png`](media/m2_repair_preview.png) | M2 before/projected-after preview, proposed actions, Apply, and Cancel |
+| [`m4_rehearsal_after_apply.png`](media/m4_rehearsal_after_apply.png) | M4 recalculation to zero blocked and zero unknown units after explicit apply |
+| [`m3_catalog_candidate.png`](media/m3_catalog_candidate.png) | M3 concrete-provider candidate, same-category rule, and explicit unverified-package warning |
+
+These screenshots prove the deterministic M1/M2/M4 presentation path and the
+M3 provider-to-UI path over fake Firestore. The M3 image does not claim a live
+official benefit account or verified package match; the separate read-only
+live Firestore query check remains documented in `feiyang_m3.md`. These images
+do not replace the final walkthrough video.
+
+## Release media
+
+The 20-second teaser is stored at
+`Project2/docs/videos/WolfGuard Project3 Teaser.webm` and linked through a
+clickable screenshot at the top of the root README. Verified media properties:
+
+- duration: exactly 20.000 seconds;
+- container/codec: WebM / VP8;
+- frame: 1280×720, 25 fps, square pixels;
+- source: only the four inspected release-build screenshots above;
+- SHA-256: `40a7c0cb0d8aea8dd6c6af7e6701ae2a1cc71405a0ecb33bf178c178d590eb68`.
+
+The 3-minute-45-second delta walkthrough is stored at
+`Project2/docs/videos/WolfGuard Project3 Walkthrough.webm` and linked from the
+root README. It is a captioned sequence of the five inspected captures above,
+paired with a timed live-narration script. Verified media properties:
+
+- duration: exactly 225.000 seconds;
+- container/codec: WebM / VP8;
+- frame: 1280×720, 25 fps, square pixels;
+- source: the five synthetic captures listed above; no account or shopper data;
+- SHA-256: `261dc4d06791c5474f8aeafb3975b26f26217d1c8a55e0ee39e7b99a9339e19a`.
+
+The walkthrough does not replace the separate live fallback in
+`sihao_60_second_demo.md` or the debug-only M3 catalog walkthrough tool.
+
+## Poster
+
+The submission-ready poster is stored at
+`Project3_Work/WolfGuard/poster/WolfGuard_Project3_Poster.pdf`. Verified
+properties and checks:
+
+- one page, US Letter landscape (`792.737 × 612.737` points);
+- Group 7 and all four member names;
+- mission, stakeholders, tech stack, Before/Now/Future milestones, four real
+  app captures cropped to readable feature close-ups, exact test/M0 evidence,
+  limitations, and both repository URLs;
+- repository, public Issues forum, and 3:45 walkthrough QR codes, each with its
+  printed URL;
+- all three codes decoded successfully both from the generated assets and from
+  a 200-DPI raster of the final PDF;
+- SHA-256: `f48a0b75be29c35099fa5bdb5502a85798bfee5a2dbac505d3861773916b3300`.
 
 ## Flutter verification
 
@@ -62,18 +142,21 @@ Run from `Project2` with Flutter 3.47.2 / Dart 3.13.2.
 
 | Gate | Command | Result |
 | --- | --- | --- |
-| Entire inherited + delta suite | `flutter test --no-pub --coverage --concurrency=1` | **457/457 passed** |
-| Count reconciliation | inherited 377 + new Sihao 80 | **457 total** |
-| M4 presentation + E2E | `flutter test --no-pub test/features/wolfguard/presentation test/e2e/wolfguard_journey_test.dart` | **80/80 passed** |
-| Device-wrapper source scenarios | `flutter test --no-pub test/e2e/wolfguard_journey_test.dart test/features/wolfguard/presentation/wolfguard_basket_screen_integration_test.dart` | **9/9 passed** |
-| Linux integration device launch | `flutter test --no-pub integration_test/wolfguard_demo_test.dart` | **Not run**: container lacks CMake; wrapper includes the 9 verified source scenarios and passes analyzer |
-| Flutter line coverage | generated `coverage/lcov.info` | **93.19%**, 2,971/3,188 lines |
+| Entire inherited + merged delta suite | `flutter test --no-pub --coverage --concurrency=1` | **674/674 passed** |
+| Team count reconciliation | inherited 377 + merged delta 297 | **674 total** |
+| Sihao presentation + E2E | `flutter test --no-pub test/features/wolfguard/presentation test/e2e/wolfguard_journey_test.dart` | **116/116 passed** |
+| Feiyang M3 catalog | `flutter test --no-pub test/features/wolfguard/catalog` | **27/27 passed** |
+| Credential-free route delta | route-policy tests plus login-page entry test | **6/6 passed** |
+| Device-wrapper source scenarios | E2E + optional seam + production basket + domain rehearsal source files | **21/21 passed** |
+| Linux integration device launch | `flutter test --no-pub integration_test/wolfguard_demo_test.dart` | **Not run**: container lacks CMake; wrapper includes the 21 verified source scenarios and passes analyzer |
+| Flutter line coverage | generated `coverage/lcov.info` | **92.98%**, 4,117/4,428 lines |
 | Strict analyzer | `flutter analyze --no-pub --fatal-infos --fatal-warnings` | **0 issues** |
-| Formatter | `dart format --output=none --set-exit-if-changed lib test integration_test` | **88 files, 0 changed** |
+| Formatter | `dart format --output=none --set-exit-if-changed lib test integration_test tool` | **127 files, 0 changed** |
 | Release web build | `flutter build web --release --no-pub` | **PASS**, `build/web` produced |
 
-The new test count exceeds Sihao's minimum of 14. It does not replace the other
-owners' test budgets or the team requirement to retest after merging M1–M3.
+Sihao's 116 presentation/E2E tests exceed the minimum of 14, and Feiyang's 27
+catalog tests exceed the minimum of 12. The merged suite also exceeds the team
+target of 100. A final rerun remains required on the default-branch merge SHA.
 
 ## M0-WG instrument
 
@@ -110,13 +193,15 @@ completed with **13/13 passed**. This result remains separate from M0-WG.
 | Gate | Result |
 | --- | --- |
 | `.github/scripts` Python tests | **11/11 passed** |
-| Project2 APL Python tests | **13/13 passed** using locked `openpyxl==3.1.5` from `requirements-apl.txt` in a `/tmp` target |
+| Project2 APL Python tests | **13/13 passed** using locked `openpyxl==3.1.5` from `scripts/requirements-apl.txt` in a `/tmp` target |
 | Firebase configuration consistency | **PASS**; CLI, FlutterFire metadata, and five platform configs agree on `wolfbyte-proj1` |
-| JavaScript tests | **Not run in this environment**: `node`, `nodejs`, and `npm` are unavailable |
+| JavaScript tests | `node --test scripts/test_enrich_nutrition_off.cjs scripts/test_import.cjs` — **16/16 passed** |
+| JavaScript LCOV summary | `node scripts/coverage_summary.cjs coverage/lcov.info` — **4,117/4,428 (93.0%)** |
 
-The missing Node runtime is an environment limitation, not a passing result.
-Run the repository JavaScript gates in CI or a Node-equipped clean clone before
-final release.
+The container had no system Node runtime, so these gates used the official
+Node.js 24.22.3 Linux x64 archive extracted under `/tmp`. Its archive SHA-256
+was verified against the release's official `SHASUMS256.txt` before execution;
+no repository dependencies were installed or changed.
 
 ## Auditable commit sequence
 
@@ -149,30 +234,45 @@ messages:
 24. `6abd278` — rehearsal-to-basket isolation acceptance test
 25. `111530a` — explicit package-mismatch evidence scenario
 26. `ffb8741` — deterministic 60-second demo runbook
+27. `c923134` — shared domain-to-UI mapping
+28. `b1c3d06` — live AppState/APL M1 report source
+29. `622ec63` — benefit-origin compatibility in immutable snapshots
+30. `c01e080` — live M2 repair coordinator
+31. `a47812d` — production `/basket` composition
+32. `d3c4b57` — shared-domain rehearsal driver
+33. `9b03d65` — shared-domain rehearsal on the basket route
+34. `c9345a6` — production device-smoke coverage
+35. `a1a6805` — production checkout-handoff acceptance
+36. `db4c94e` — conservative M3 candidate evidence mapping
+37. `717f399` — selected domain candidate to M2 repair bridge
+38. `0f92253` — optional M3 production composition seam
+39. `3e37aba` — credential-free deterministic rehearsal entry
+40. `fcfaec3` — 20-second Project 3 teaser and README entry
+41. `1272729` — deterministic M3 provider walkthrough and smoke test
+
+Feiyang's concrete catalog implementation and production wiring arrived in PR
+#5; its merge commit is `588866d`. The owned capability commits and evidence
+are listed in `evidence/feiyang_m3.md`.
 
 Evidence-only refresh commits are intentionally omitted from this capability
 list but remain visible in the complete Git history.
 
-At the verified parent, Sihao's delta contains 35 changed files, 5,857
-insertions, and 7 deletions. Merge history, not this count alone, is the
+From shared integration base `d2005dd` through the verified implementation
+parent, the final integration tranche contains 24 changed files, 3,116
+insertions, and 113 deletions. Merge history, not this count alone, is the
 authoritative grading evidence.
 
-## Required integration handoff
+## Required final-release handoff
 
-After the other owners merge their frozen contracts and implementations:
-
-1. Implement a narrow production adapter from `AppState` + the shared analyzer
-   into `WolfGuardLiveReportSource` and immutable display snapshots.
-2. Map Wenbo's plan and apply outcomes into the existing repair callbacks.
-3. Map Feiyang's candidates into
-   `WolfGuardReplacementCandidateViewData` without losing UPC or inventing
-   package evidence.
-4. Inject that adapter and the repair/catalog callbacks through the existing
-   `WolfGuardBasketIntegration` seam in the app route/composition root.
-5. Replace the presentation-only rehearsal driver with isolated synthetic
-   domain fixtures using the same shared analyzer/planner as the real basket.
-6. Add production-adapter tests, rerun all 457 current tests plus the other
-   owners' tests, analyzer, formatter, web build, Python, JavaScript, inherited
-   M0, and M0-WG gates.
-7. Record the merged final SHA and replace every pending status above with
-   evidence only after it actually passes.
+1. Review and merge `Sihao` into the team default branch without rewriting the
+   milestone history.
+2. Rerun the complete Section 13 gate on the resulting default-branch SHA and
+   record that SHA in every owner's evidence file.
+3. Have Feiyang refresh `feiyang_m3.md`; its pre-merge status text still says
+   the production route is not wired, although PR #5 now wires it. It should
+   reference the M3 integration screenshot now stored under `evidence/media/`.
+4. Upload the finished poster PDF to Moodle and the shared poster folder with
+   the inherited and fork URLs. The poster, teaser, and walkthrough are linked
+   from the README.
+5. Keep the participant M0 claim **Not Verified** unless real participant
+   trials are completed under the documented protocol.

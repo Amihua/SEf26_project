@@ -4,6 +4,16 @@
     <strong>A WIC shopping assistant for product lookup, basket management, and checkout guidance</strong>
 </p>
 
+## 🛡️ Project 3: WolfGuard
+
+[![WolfGuard Project 3 teaser: synthetic basket with covered, self-paid, blocked, and unknown outcomes](Project3_Work/WolfGuard/evidence/media/m4_rehearsal.png)](Project2/docs/videos/WolfGuard%20Project3%20Teaser.webm)
+
+**[Watch the 20-second WolfGuard teaser](Project2/docs/videos/WolfGuard%20Project3%20Teaser.webm).**
+WolfGuard analyzes the whole basket, explains uncertain or blocked items,
+previews confirmed repairs, finds evidence-safe APL replacements, and hands a
+reviewed basket back to the inherited QR checkout flow. The public synthetic
+rehearsal requires no credentials.
+
 <p align="center">
     <a href="https://doi.org/10.5281/zenodo.23523951">
         <img src="https://zenodo.org/badge/1343158445.svg"
@@ -75,17 +85,6 @@
     </a>
 </p>
 
-**🎬 Project 2 teaser — 18 seconds**
-
-https://github.com/user-attachments/assets/b2ab8bb9-fdce-4d43-b549-b2f909a34a38
-
-[Feature walkthrough — 3 minutes, 26 seconds](Project2/docs/videos/WolfBite%20Walkthrough.mov)
-
-The [original teaser](Project2/docs/videos/Wolfbite%20Teaser%20Video.mov) and
-walkthrough are also available in the repository. To watch a repository video,
-select **View raw** or **Download raw file** and open the `.mov` file in a video player.
-
-
 <p align="center">
     Extended by Team 7 for CSC 510 Project 2 at NC State University,
     building on the previous teams’ WolfBite implementation.
@@ -112,6 +111,11 @@ Team 7 is extending the previous teams’ Flutter/Firebase application
 for Project 2, including an imported North Carolina WIC Authorized
 Product List (APL) and item-level checkout help.
 
+For Project 3, Andy, Wenbo, Feiyang, and Sihao extend that inherited Project 2
+code with WolfGuard. The delta remains separated into whole-basket analysis,
+confirmed repair planning, APL-backed replacement search, and the integrated
+readiness/demo experience.
+
 The application is in `Project2/` (formerly `Project3/`). Historical reports
 and saved test logs retain the folder name used when they were recorded.
 
@@ -137,6 +141,19 @@ does not guarantee acceptance at the register.
 
 ## 🎬 Demo Videos
 
+### Project 3 — WolfGuard
+
+- [One-page Project 3 poster](Project3_Work/WolfGuard/poster/WolfGuard_Project3_Poster.pdf)
+- [Teaser — 20 seconds](Project2/docs/videos/WolfGuard%20Project3%20Teaser.webm)
+- [Feature walkthrough — 3 minutes, 45 seconds](Project2/docs/videos/WolfGuard%20Project3%20Walkthrough.webm)
+
+Both Project 3 videos use inspected app captures and contain no credentials or
+shopper data. The walkthrough has a timed
+[operator narration](Project3_Work/WolfGuard/evidence/walkthrough_narration.md).
+The
+[60-second operator runbook](Project3_Work/WolfGuard/evidence/sihao_60_second_demo.md)
+provides the deterministic live-demo fallback.
+
 ### Project 2
 
 - [Teaser — 18 seconds](Project2/docs/videos/Wolfbite%20Teaser%20Video.mov)
@@ -155,6 +172,18 @@ of automated checks and remaining demonstration verification.
 ---
 
 ## ✨ Features
+
+### Project 3 — WolfGuard Extension
+
+- **Whole-basket preflight:** Classifies every unit as covered, self-paid,
+  blocked, or unknown and explains each non-covered result.
+- **Confirmed repair plans:** Shows the current and projected basket before
+  any reduce, remove, self-pay, or replacement action is applied.
+- **Evidence-safe replacements:** Preserves exact APL UPCs, filters by canonical
+  benefit category, and never invents missing package evidence.
+- **Safe handoff and rehearsal:** Recalculates after repair, protects the
+  inherited QR flow, and provides a credential-free synthetic demo using the
+  production M1/M2/M4 components.
 
 ### Team 7 - Project 2 Updates
 
