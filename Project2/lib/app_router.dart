@@ -11,6 +11,9 @@ import 'package:provider/provider.dart';
 import 'features/wolfguard/catalog/apl_candidate_provider.dart';
 import 'features/wolfguard/domain/wolfguard_ports.dart';
 import 'features/wolfguard/presentation/wolfguard_basket_screen.dart';
+import 'features/wolfguard/presentation/wolfguard_domain_rehearsal_driver.dart';
+import 'features/wolfguard/presentation/wolfguard_rehearsal_screen.dart';
+import 'routing/app_route_access.dart';
 import 'state/app_state.dart';
 import 'screens/scan_screen.dart';
 import 'screens/balances_screen.dart';
@@ -49,10 +52,11 @@ class GoRouterRefreshStream extends ChangeNotifier {
 ///
 /// Defines the app's complete route structure with auth guards:
 /// - `/login` and `/signup`: Authentication screens (unauthenticated only)
+/// - `/wolfguard-rehearsal`: Public, synthetic, offline-safe demonstration
 /// - `/scan`, `/basket`, `/balances`, `/receipt`: Authenticated app screens
 ///
 /// The `redirect` callback enforces authentication rules:
-/// - Logged-out users can only access auth routes
+/// - Logged-out users can access auth routes and the synthetic rehearsal
 /// - Logged-in users are redirected from auth routes to `/scan`
 ///
 /// Main screens are wrapped in [_MainShell] which provides the bottom
@@ -81,6 +85,14 @@ final GoRouter router = GoRouter(
     // Route: `/signup`
     // Access: Unauthenticated users only
     GoRoute(path: '/signup', builder: (context, state) => const SignupPage()),
+
+    // Public deterministic demonstration. This route reads no shopper state
+    // and deliberately remains available without credentials.
+    GoRoute(
+      path: wolfGuardRehearsalPath,
+      builder: (context, state) =>
+          WolfGuardRehearsalScreen(driver: WolfGuardDomainRehearsalDriver()),
+    ),
 
     // ---------- Main app shell with bottom navigation ----------
 
@@ -162,7 +174,7 @@ final GoRouter router = GoRouter(
   //
   // Rules:
   // 1. **Logged-out users** (no [FirebaseAuth.currentUser]):
-  //    - Can only access `/login` and `/signup`
+  //    - Can access `/login`, `/signup`, and `/wolfguard-rehearsal`
   //    - Are redirected to `/login` if they try protected routes
   //
   // 2. **Logged-in users** (has [FirebaseAuth.currentUser]):
@@ -186,29 +198,10 @@ final GoRouter router = GoRouter(
     // non-null = logged in with email/UID available
     final user = FirebaseAuth.instance.currentUser;
 
-    // Extract requested route path.
-    //
-    // Example: state.uri.path returns '/login', '/scan', etc.
-    final path = state.uri.path;
-
-    // Check if the requested route is an authentication route.
-    //
-    // Auth routes are routes that should only be accessed by logged-out users.
-    final isAuthRoute = path == '/login' || path == '/signup';
-
-    // Logged out → restrict to auth routes only
-    if (user == null) {
-      // If trying to access auth route (login/signup), allow it.
-      // Otherwise, redirect to login.
-      return isAuthRoute ? null : '/login';
-    }
-
-    // Logged in → prevent auth routes, redirect to main screen
-    if (isAuthRoute) return '/scan';
-
-    // User is authenticated and trying to access a valid route.
-    // Allow navigation.
-    return null;
+    return appRouteRedirect(
+      isAuthenticated: user != null,
+      path: state.uri.path,
+    );
   },
 
   // Refreshes the route state when auth changes.

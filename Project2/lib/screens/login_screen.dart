@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:go_router/go_router.dart';
 
+import '../routing/app_route_access.dart';
+
 /// Login screen for user authentication using [FirebaseAuth].
 ///
 /// Provides email/password authentication with:
@@ -141,6 +143,23 @@ class _LoginScreenState extends State<LoginScreen> {
                     TextButton(
                       onPressed: () => context.go('/signup'),
                       child: const Text('Create account'),
+                    ),
+                    const Divider(height: 24),
+                    SizedBox(
+                      width: double.infinity,
+                      child: OutlinedButton.icon(
+                        onPressed: () => context.go(wolfGuardRehearsalPath),
+                        icon: const Icon(Icons.shield_outlined),
+                        label: const Text('Try WolfGuard rehearsal'),
+                      ),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      'Synthetic data only · no account required',
+                      style: theme.textTheme.bodySmall?.copyWith(
+                        color: theme.colorScheme.onSurfaceVariant,
+                      ),
+                      textAlign: TextAlign.center,
                     ),
                   ],
                 ),
