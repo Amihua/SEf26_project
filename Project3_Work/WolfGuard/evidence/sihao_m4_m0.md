@@ -119,6 +119,22 @@ paired with a timed live-narration script. Verified media properties:
 The walkthrough does not replace the separate live fallback in
 `sihao_60_second_demo.md` or the debug-only M3 catalog walkthrough tool.
 
+## Poster
+
+The submission-ready poster is stored at
+`Project3_Work/WolfGuard/poster/WolfGuard_Project3_Poster.pdf`. Verified
+properties and checks:
+
+- one page, US Letter landscape (`792.737 × 612.737` points);
+- Group 7 and all four member names;
+- mission, stakeholders, tech stack, Before/Now/Future milestones, four real
+  app captures, exact test/M0 evidence, limitations, and both repository URLs;
+- repository, public Issues forum, and 3:45 walkthrough QR codes, each with its
+  printed URL;
+- all three codes decoded successfully both from the generated assets and from
+  a 200-DPI raster of the final PDF;
+- SHA-256: `54c43d23f24e35e56a54c7a1f1ea4555c90e444141b6f33397620423d3e0b8e3`.
+
 ## Flutter verification
 
 Run from `Project2` with Flutter 3.47.2 / Dart 3.13.2.
@@ -254,7 +270,8 @@ authoritative grading evidence.
 3. Have Feiyang refresh `feiyang_m3.md`; its pre-merge status text still says
    the production route is not wired, although PR #5 now wires it. It should
    reference the M3 integration screenshot now stored under `evidence/media/`.
-4. Finish the poster. The 20-second teaser and 3-minute-45-second walkthrough
-   are already linked from the README.
+4. Upload the finished poster PDF to Moodle and the shared poster folder with
+   the inherited and fork URLs. The poster, teaser, and walkthrough are linked
+   from the README.
 5. Keep the participant M0 claim **Not Verified** unless real participant
    trials are completed under the documented protocol.

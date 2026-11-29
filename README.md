@@ -143,6 +143,7 @@ does not guarantee acceptance at the register.
 
 ### Project 3 — WolfGuard
 
+- [One-page Project 3 poster](Project3_Work/WolfGuard/poster/WolfGuard_Project3_Poster.pdf)
 - [Teaser — 20 seconds](Project2/docs/videos/WolfGuard%20Project3%20Teaser.webm)
 - [Feature walkthrough — 3 minutes, 45 seconds](Project2/docs/videos/WolfGuard%20Project3%20Walkthrough.webm)
 
