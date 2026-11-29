@@ -5,7 +5,8 @@ Branch: `Sihao`
 Inherited fork point: `7b55bf1`
 Shared M1/M2 integration base: `d2005dd`
 Shared M3 integration merge: `588866d`
-Verified implementation parent: `588866d`
+Verified implementation parent: `3e37aba`
+Visual evidence commit: `59ab801`
 Final merge SHA: record after integration into the team default branch
 
 ## Honest status
@@ -30,15 +31,15 @@ Feiyang's M3 are merged into this branch. Therefore:
 - the concrete replacement path is verified with fake Firestore through
   search, preview, cancel, retry, apply, and recalculation; separate
   production-composition tests verify the repaired checkout handoff to QR;
-- the deterministic 60-second operator runbook is committed, but the required
-  screenshot/clip has not yet been recorded;
+- the deterministic 60-second operator runbook and synthetic M1/M2/M4
+  screenshots are committed under `evidence/media/`;
 - M0-WG synthetic fixtures verify the instrument only; participant outcome
   claim is **Not Verified**.
 
 Describe this branch as containing all four integrated milestone
 implementations. Do not describe the Project 3 release as complete until this
-branch is merged to the default branch and the required visual artifacts are
-recorded.
+branch is merged to the default branch and the required release videos and
+poster are recorded.
 
 ## Implemented M4 delta
 
@@ -54,7 +55,8 @@ recorded.
 | Full M1/M2/M3/M4 journey | Live AppState → report → catalog candidate → preview → atomic apply → recalculate → inherited QR | Verified by combined concrete-provider and production-checkout tests; no single test is claimed to cover every step |
 | Replacement journey | Exact APL UPC → UI selection → M2 preview → cancel/retry/apply → recalculate | Verified with concrete `AplCandidateProvider` and fake Firestore |
 | Inherited BasketScreen/QR wiring | Optional live panel and guarded checkout preserve the existing QR route; omitted integration preserves inherited behavior | Verified |
-| Default app rehearsal entry | Basket-screen shield opens an isolated four-state scenario using shared M1/M2 logic | Verified |
+| Credential-free rehearsal entry | Login-page action and `/wolfguard-rehearsal` open an isolated four-state scenario without credentials; shopper-data routes remain protected | Verified |
+| Signed-in rehearsal entry | Basket-screen shield opens the same isolated scenario using shared M1/M2 logic | Verified |
 | Real AppState/domain adapter | M1 report source, M2 repair coordinator, concrete M3 callbacks | Verified |
 | Production shared-logic rehearsal driver | Same M1 analyzer, M2 planner/applier, and mapper as normal basket | Verified |
 
@@ -67,21 +69,39 @@ Andy's domain/engine, Wenbo's repair/AppState, or Feiyang's catalog/service
 files. Feiyang's PR #5 included the reviewed `app_router.dart` wiring as the
 documented ownership exception.
 
+## Visual evidence
+
+All four files below were captured from the release web build through the
+public deterministic rehearsal route. They are visibly labeled synthetic and
+contain no credentials or shopper data:
+
+| Artifact | Visible claim |
+| --- | --- |
+| [`m4_rehearsal.png`](media/m4_rehearsal.png) | M4 public rehearsal plus covered, self-paid, blocked, and unknown states |
+| [`m1_report.png`](media/m1_report.png) | M1 whole-basket report, per-line explanations, and explicit package evidence |
+| [`m2_repair_preview.png`](media/m2_repair_preview.png) | M2 before/projected-after preview, proposed actions, Apply, and Cancel |
+| [`m4_rehearsal_after_apply.png`](media/m4_rehearsal_after_apply.png) | M4 recalculation to zero blocked and zero unknown units after explicit apply |
+
+These screenshots prove the deterministic M1/M2/M4 presentation path. They do
+not replace the still-required M3 catalog screenshot or the final teaser and
+walkthrough videos.
+
 ## Flutter verification
 
 Run from `Project2` with Flutter 3.47.2 / Dart 3.13.2.
 
 | Gate | Command | Result |
 | --- | --- | --- |
-| Entire inherited + merged delta suite | `flutter test --no-pub --coverage --concurrency=1` | **667/667 passed** |
-| Team count reconciliation | inherited 377 + merged delta 290 | **667 total** |
+| Entire inherited + merged delta suite | `flutter test --no-pub --coverage --concurrency=1` | **673/673 passed** |
+| Team count reconciliation | inherited 377 + merged delta 296 | **673 total** |
 | Sihao presentation + E2E | `flutter test --no-pub test/features/wolfguard/presentation test/e2e/wolfguard_journey_test.dart` | **116/116 passed** |
 | Feiyang M3 catalog | `flutter test --no-pub test/features/wolfguard/catalog` | **27/27 passed** |
+| Credential-free route delta | route-policy tests plus login-page entry test | **6/6 passed** |
 | Device-wrapper source scenarios | E2E + optional seam + production basket + domain rehearsal source files | **21/21 passed** |
 | Linux integration device launch | `flutter test --no-pub integration_test/wolfguard_demo_test.dart` | **Not run**: container lacks CMake; wrapper includes the 21 verified source scenarios and passes analyzer |
-| Flutter line coverage | generated `coverage/lcov.info` | **92.96%**, 4,108/4,419 lines |
+| Flutter line coverage | generated `coverage/lcov.info` | **92.98%**, 4,117/4,428 lines |
 | Strict analyzer | `flutter analyze --no-pub --fatal-infos --fatal-warnings` | **0 issues** |
-| Formatter | `dart format --output=none --set-exit-if-changed lib test integration_test tool` | **123 files, 0 changed** |
+| Formatter | `dart format --output=none --set-exit-if-changed lib test integration_test tool` | **125 files, 0 changed** |
 | Release web build | `flutter build web --release --no-pub` | **PASS**, `build/web` produced |
 
 Sihao's 116 presentation/E2E tests exceed the minimum of 14, and Feiyang's 27
@@ -123,10 +143,10 @@ completed with **13/13 passed**. This result remains separate from M0-WG.
 | Gate | Result |
 | --- | --- |
 | `.github/scripts` Python tests | **11/11 passed** |
-| Project2 APL Python tests | **13/13 passed** using locked `openpyxl==3.1.5` from `requirements-apl.txt` in a `/tmp` target |
+| Project2 APL Python tests | **13/13 passed** using locked `openpyxl==3.1.5` from `scripts/requirements-apl.txt` in a `/tmp` target |
 | Firebase configuration consistency | **PASS**; CLI, FlutterFire metadata, and five platform configs agree on `wolfbyte-proj1` |
 | JavaScript tests | `node --test scripts/test_enrich_nutrition_off.cjs scripts/test_import.cjs` — **16/16 passed** |
-| JavaScript LCOV summary | `node scripts/coverage_summary.cjs coverage/lcov.info` — **4,108/4,419 (93.0%)** |
+| JavaScript LCOV summary | `node scripts/coverage_summary.cjs coverage/lcov.info` — **4,117/4,428 (93.0%)** |
 
 The container had no system Node runtime, so these gates used the official
 Node.js 24.22.3 Linux x64 archive extracted under `/tmp`. Its archive SHA-256
@@ -176,6 +196,7 @@ messages:
 36. `db4c94e` — conservative M3 candidate evidence mapping
 37. `717f399` — selected domain candidate to M2 repair bridge
 38. `0f92253` — optional M3 production composition seam
+39. `3e37aba` — credential-free deterministic rehearsal entry
 
 Feiyang's concrete catalog implementation and production wiring arrived in PR
 #5; its merge commit is `588866d`. The owned capability commits and evidence
@@ -184,10 +205,10 @@ are listed in `evidence/feiyang_m3.md`.
 Evidence-only refresh commits are intentionally omitted from this capability
 list but remain visible in the complete Git history.
 
-From shared integration base `d2005dd` through the verified parent, the final
-integration tranche contains 20 changed files, 2,979 insertions, and 85
-deletions. Merge history, not this count alone, is the authoritative grading
-evidence.
+From shared integration base `d2005dd` through the verified implementation
+parent, the final integration tranche contains 24 changed files, 3,116
+insertions, and 113 deletions. Merge history, not this count alone, is the
+authoritative grading evidence.
 
 ## Required final-release handoff
 
@@ -197,7 +218,9 @@ evidence.
    record that SHA in every owner's evidence file.
 3. Have Feiyang refresh `feiyang_m3.md`; its pre-merge status text still says
    the production route is not wired, although PR #5 now wires it.
-4. Record milestone screenshots, the 12–30 second teaser, and the 2–5 minute
-   walkthrough; link both videos from the root README and finish the poster.
-5. Keep the participant M0 claim **Not Verified** unless real participant
+4. Have Feiyang record the remaining M3 catalog screenshot or clip. M1, M2,
+   and M4 synthetic screenshots are already stored under `evidence/media/`.
+5. Record the 12–30 second teaser and 2–5 minute walkthrough, link both videos
+   from the root README, and finish the poster.
+6. Keep the participant M0 claim **Not Verified** unless real participant
    trials are completed under the documented protocol.
