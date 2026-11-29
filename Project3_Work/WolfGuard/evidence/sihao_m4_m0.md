@@ -1,6 +1,6 @@
 # Sihao M4 + M0 Engineering Evidence
 
-Evidence date: 2026-11-28 (America/New_York)
+Evidence date: 2026-11-29 (America/New_York)
 Branch: `Sihao`
 Inherited fork point: `7b55bf1`
 Shared M1/M2 integration base: `d2005dd`
@@ -8,6 +8,7 @@ Shared M3 integration merge: `588866d`
 Verified implementation parent: `3e37aba`
 Visual evidence commit: `59ab801`
 Teaser commit: `fcfaec3`
+M3 catalog walkthrough commit: `1272729`
 Final merge SHA: record after integration into the team default branch
 
 ## Honest status
@@ -32,7 +33,7 @@ Feiyang's M3 are merged into this branch. Therefore:
 - the concrete replacement path is verified with fake Firestore through
   search, preview, cancel, retry, apply, and recalculation; separate
   production-composition tests verify the repaired checkout handoff to QR;
-- the deterministic 60-second operator runbook, synthetic M1/M2/M4
+- the deterministic 60-second operator runbook, synthetic M1/M2/M3/M4
   screenshots, and 20-second Project 3 teaser are committed;
 - M0-WG synthetic fixtures verify the instrument only; participant outcome
   claim is **Not Verified**.
@@ -72,9 +73,11 @@ documented ownership exception.
 
 ## Visual evidence
 
-All four files below were captured from the release web build through the
-public deterministic rehearsal route. They are visibly labeled synthetic and
-contain no credentials or shopper data:
+The first four files below were captured from the release web build through
+the public deterministic rehearsal route. The M3 image was captured from the
+debug-only `tool/wolfguard_m3_walkthrough.dart` entry, which runs the concrete
+`AplCandidateProvider` and inherited `AplService` against fake Firestore. All
+five are visibly labeled synthetic and contain no credentials or shopper data:
 
 | Artifact | Visible claim |
 | --- | --- |
@@ -82,10 +85,13 @@ contain no credentials or shopper data:
 | [`m1_report.png`](media/m1_report.png) | M1 whole-basket report, per-line explanations, and explicit package evidence |
 | [`m2_repair_preview.png`](media/m2_repair_preview.png) | M2 before/projected-after preview, proposed actions, Apply, and Cancel |
 | [`m4_rehearsal_after_apply.png`](media/m4_rehearsal_after_apply.png) | M4 recalculation to zero blocked and zero unknown units after explicit apply |
+| [`m3_catalog_candidate.png`](media/m3_catalog_candidate.png) | M3 concrete-provider candidate, same-category rule, and explicit unverified-package warning |
 
-These screenshots prove the deterministic M1/M2/M4 presentation path. They do
-not replace the still-required M3 catalog screenshot or the final walkthrough
-video.
+These screenshots prove the deterministic M1/M2/M4 presentation path and the
+M3 provider-to-UI path over fake Firestore. The M3 image does not claim a live
+official benefit account or verified package match; the separate read-only
+live Firestore query check remains documented in `feiyang_m3.md`. These images
+do not replace the final walkthrough video.
 
 ## Release media
 
@@ -214,6 +220,7 @@ messages:
 38. `0f92253` — optional M3 production composition seam
 39. `3e37aba` — credential-free deterministic rehearsal entry
 40. `fcfaec3` — 20-second Project 3 teaser and README entry
+41. `1272729` — deterministic M3 provider walkthrough and smoke test
 
 Feiyang's concrete catalog implementation and production wiring arrived in PR
 #5; its merge commit is `588866d`. The owned capability commits and evidence
@@ -234,10 +241,9 @@ authoritative grading evidence.
 2. Rerun the complete Section 13 gate on the resulting default-branch SHA and
    record that SHA in every owner's evidence file.
 3. Have Feiyang refresh `feiyang_m3.md`; its pre-merge status text still says
-   the production route is not wired, although PR #5 now wires it.
-4. Have Feiyang record the remaining M3 catalog screenshot or clip. M1, M2,
-   and M4 synthetic screenshots are already stored under `evidence/media/`.
-5. Record the 2–5 minute walkthrough, link it from the root README, and finish
+   the production route is not wired, although PR #5 now wires it. It should
+   reference the M3 integration screenshot now stored under `evidence/media/`.
+4. Record the 2–5 minute walkthrough, link it from the root README, and finish
    the poster. The 20-second teaser is already linked at the README top.
-6. Keep the participant M0 claim **Not Verified** unless real participant
+5. Keep the participant M0 claim **Not Verified** unless real participant
    trials are completed under the documented protocol.
