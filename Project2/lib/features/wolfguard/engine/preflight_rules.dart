@@ -381,7 +381,7 @@ abstract final class PreflightIssues {
         '${productLabel(line)} is $selected; the $category category permits '
         '$permitted.',
     suggestedNextStep:
-        'Replace it with a $permitted package or keep it self-paid.',
+        'Swap in a package that is $permitted, or keep it self-paid.',
     evidenceLabels: [
       'Selected package: $selected (${evidence.sourceLabel})',
       'Permitted package: $permitted',
