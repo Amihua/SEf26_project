@@ -6,9 +6,9 @@
 
 ## 🛡️ Project 3: WolfGuard
 
-[![WolfGuard Project 3 teaser: synthetic basket with covered, self-paid, blocked, and unknown outcomes](Project3_Work/WolfGuard/evidence/media/m4_rehearsal.png)](Project2/docs/videos/WolfGuard%20Project3%20Teaser.webm)
+[![WolfGuard Project 3 teaser: synthetic basket with covered, self-paid, blocked, and unknown outcomes](Project3_Work/WolfGuard/evidence/media/m4_rehearsal.png)](Project3_Work/WolfGuard/WolfGuard%20Project3%20Teaser.mp4)
 
-**[Watch the 20-second WolfGuard teaser](Project2/docs/videos/WolfGuard%20Project3%20Teaser.webm).**
+**[Watch the 20-second WolfGuard teaser](Project3_Work/WolfGuard/WolfGuard%20Project3%20Teaser.mp4).**
 WolfGuard analyzes the whole basket, explains uncertain or blocked items,
 previews confirmed repairs, finds evidence-safe APL replacements, and hands a
 reviewed basket back to the inherited QR checkout flow. The public synthetic
@@ -144,8 +144,8 @@ does not guarantee acceptance at the register.
 ### Project 3 — WolfGuard
 
 - [One-page Project 3 poster](Project3_Work/WolfGuard/poster/WolfGuard_Project3_Poster.pdf)
-- [Teaser — 20 seconds](Project2/docs/videos/WolfGuard%20Project3%20Teaser.webm)
-- [Feature walkthrough — 3 minutes, 45 seconds](Project2/docs/videos/WolfGuard%20Project3%20Walkthrough.webm)
+- [Teaser — 20 seconds](Project3_Work/WolfGuard/WolfGuard%20Project3%20Teaser.mp4)
+- [Feature walkthrough — 3 minutes, 45 seconds](https://youtu.be/Hq7lyIhvIMs)
 
 Both Project 3 videos use inspected app captures and contain no credentials or
 shopper data. The walkthrough has a timed
