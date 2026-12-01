@@ -6,7 +6,7 @@ import 'package:qr/qr.dart';
 const links = <String, String>{
   'repo': 'https://github.com/Amihua/SEf26_project',
   'forum': 'https://github.com/Amihua/SEf26_project/issues',
-  'walkthrough': 'https://github.com/Amihua/SEf26_project/blob/main/Project2/docs/videos/WolfGuard%20Project3%20Walkthrough.webm',
+  'walkthrough': 'https://youtu.be/Hq7lyIhvIMs',
 };
 
 void main() {

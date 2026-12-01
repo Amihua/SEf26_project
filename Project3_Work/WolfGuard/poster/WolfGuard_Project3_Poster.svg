@@ -151,22 +151,27 @@
   <!-- QR footer -->
   <rect x="20" y="626" width="1016" height="170" rx="14" fill="#111f36" stroke="#314669" stroke-width="1.2"/>
   <text x="34" y="648" class="section">SCAN THE RECEIPTS</text>
-  <text x="214" y="648" class="small">Every QR has its URL printed below. The walkthrough opens from the merged `main` branch.</text>
+  <text x="214" y="648" class="small">Every QR has its URL printed below. Select or scan a code to open its destination.</text>
 
-  <image x="48" y="660" width="84" height="84" xlink:href="assets/qr_repo.png"/>
-  <text x="144" y="681" class="body strong">REPOSITORY</text>
-  <text x="144" y="699" class="tiny">https://github.com/Amihua/</text>
-  <text x="144" y="711" class="tiny">SEf26_project</text>
+  <a xlink:href="https://github.com/Amihua/SEf26_project" target="_blank">
+    <image x="48" y="660" width="84" height="84" xlink:href="assets/qr_repo.png"/>
+    <text x="144" y="681" class="body strong">REPOSITORY</text>
+    <text x="144" y="699" class="tiny">https://github.com/Amihua/</text>
+    <text x="144" y="711" class="tiny">SEf26_project</text>
+  </a>
 
-  <image x="371" y="660" width="84" height="84" xlink:href="assets/qr_forum.png"/>
-  <text x="467" y="681" class="body strong">DISCUSSION / ISSUES</text>
-  <text x="467" y="699" class="tiny">https://github.com/Amihua/</text>
-  <text x="467" y="711" class="tiny">SEf26_project/issues</text>
+  <a xlink:href="https://github.com/Amihua/SEf26_project/issues" target="_blank">
+    <image x="371" y="660" width="84" height="84" xlink:href="assets/qr_forum.png"/>
+    <text x="467" y="681" class="body strong">DISCUSSION / ISSUES</text>
+    <text x="467" y="699" class="tiny">https://github.com/Amihua/</text>
+    <text x="467" y="711" class="tiny">SEf26_project/issues</text>
+  </a>
 
-  <image x="694" y="660" width="84" height="84" xlink:href="assets/qr_walkthrough.png"/>
-  <text x="790" y="681" class="body strong">3:45 FEATURE WALKTHROUGH</text>
-  <text x="790" y="699" class="tiny">https://github.com/Amihua/SEf26_project/blob/main/</text>
-  <text x="790" y="711" class="tiny">Project2/docs/videos/WolfGuard%20Project3%20Walkthrough.webm</text>
+  <a xlink:href="https://youtu.be/Hq7lyIhvIMs" target="_blank">
+    <image x="694" y="660" width="84" height="84" xlink:href="assets/qr_walkthrough.png"/>
+    <text x="790" y="681" class="body strong">3:45 FEATURE WALKTHROUGH</text>
+    <text x="790" y="705" class="tiny">https://youtu.be/Hq7lyIhvIMs</text>
+  </a>
 
   <line x1="34" y1="756" x2="1022" y2="756" class="rule"/>
   <text x="34" y="775" class="tiny">Inherited Project 2: https://github.com/closeabigaile/SEf26_project</text>
