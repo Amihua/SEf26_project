@@ -3,7 +3,8 @@
 Evidence date: 2026-11-27 (America/New_York)
 Branch: `p3/feiyang-catalog`
 Base: `Sihao` @ `08c00e6` (contains merged M1 PR #2/#3 and M2 PR #4)
-Final merge SHA: record after integration into the team default branch
+Final merge SHA: PR #5 merged into `Sihao` as `588866d`; reached `main` in
+PR #6 (`094cd95`). Project 3 submitted commit: `73675db`.
 
 ## Honest status
 
@@ -14,11 +15,15 @@ Final merge SHA: record after integration into the team default branch
   Firestore, drives Sihao's production `WolfGuardBasketScreen` through
   candidate search → preview → cancel → preview → apply, plus Retry after a
   catalog failure and the honest empty state.
-- **Not yet visible in the running app:** the `/basket` route still builds
-  `WolfGuardBasketScreen()` without a provider. `app_router.dart` belongs to
-  Sihao (plan Section 5.5), so the one-line wiring is a requested diff below,
-  not an edit on this branch. M3 counts as **done** under plan Section 4 only
-  after that diff merges and a screenshot or clip is recorded.
+- **Visible in the running app:** the `/basket` route constructs the concrete
+  `AplCandidateProvider`. The wiring is commit `062cca9` (the requested diff
+  below, applied as the documented ownership exception for Sihao-owned
+  `app_router.dart`), merged with PR #5 (`588866d`) and on `main` through
+  PR #6 (`094cd95`). Screenshot:
+  [`media/m3_catalog_candidate.png`](media/m3_catalog_candidate.png)
+  (`1a4912f`), captured over fake Firestore with
+  `Project2/tool/wolfguard_m3_walkthrough.dart` (`1272729`). M3 is **done**
+  under plan Section 4.
 - Candidates are same-category APL listings only. WolfGuard does not claim a
   verified package match, an official eWIC balance, or checkout acceptance.
 
@@ -114,9 +119,12 @@ as in CI).
 
 ## Requested diff for Sihao (`Project2/lib/app_router.dart`)
 
+**Status: applied.** This diff was committed unchanged as `062cca9` and
+merged with PR #5 (`588866d`).
+
 The diff was applied in a throwaway worktree and verified there (format clean,
-analyzer clean, 317 basket/E2E/WolfGuard tests passing). It is **not**
-committed on this branch. One provider is cached per `AppState`, so route
+analyzer clean, 317 basket/E2E/WolfGuard tests passing). At the time of this
+verification it was not yet committed on this branch. One provider is cached per `AppState`, so route
 rebuilds keep the same provider identity and do not reset the live
 WolfGuard binding in `WolfGuardBasketScreen.didUpdateWidget`.
 
@@ -150,12 +158,17 @@ WolfGuard binding in `WolfGuardBasketScreen.didUpdateWidget`.
 +    _wolfGuardCandidates[state] ??= AplCandidateProvider(state.productCatalog);
 ```
 
-## Remaining before M3 is done
+## Completion items (all done)
 
-1. Sihao approves the wiring commit `062cca9` in PR #5 (an ownership
-   exception, since `app_router.dart` is Sihao-owned), or replaces it.
-2. Record a screenshot or clip of a live candidate with its evidence label.
-3. Merge to the team default branch and record the merge SHA here.
+1. **Done.** Wiring commit `062cca9` was accepted in PR #5 as the documented
+   ownership exception for `app_router.dart` and merged as `588866d`.
+2. **Done.** Screenshot
+   [`media/m3_catalog_candidate.png`](media/m3_catalog_candidate.png)
+   (`1a4912f`) shows a concrete-provider candidate with its evidence label.
+   It was captured over fake Firestore with
+   `Project2/tool/wolfguard_m3_walkthrough.dart` (`1272729`), not from a live
+   shopper account.
+3. **Done.** Reached `main` in PR #6 (`094cd95`); submitted commit `73675db`.
 
 ## Live Firestore check (2026-11-27)
 
@@ -179,5 +192,6 @@ printed or stored), read-only REST `runQuery` calls, then account deletion
   M3 must not derive a package size from it.
 - Limits: the live sample showed no spelling variants (the code and label
   queries returned the same products), so variant handling is covered only by
-  the fake-Firestore tests. This check called the REST API directly; an
-  in-app screenshot or clip is still outstanding.
+  the fake-Firestore tests. This check called the REST API directly. The
+  in-app screenshot is `media/m3_catalog_candidate.png` (fake Firestore; see
+  Completion items above).
