@@ -133,7 +133,8 @@ properties and checks:
   printed URL;
 - all three codes decoded successfully both from the generated assets and from
   a 200-DPI raster of the final PDF;
-- SHA-256: `f48a0b75be29c35099fa5bdb5502a85798bfee5a2dbac505d3861773916b3300`.
+- SHA-256: `903f1243f2ab296a9c42992a927e84ed708b6c70576a62670480a9bbfc7a8e84`
+  (regenerated 2026-12-03 for the Group 12 correction).
 
 ## Flutter verification
 
