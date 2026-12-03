@@ -2,14 +2,14 @@
 
 Evidence date: 2026-11-29 (America/New_York)
 Branch: `Sihao`
-Inherited fork point: `7b55bf1`
+Inherited fork point: `fdd6efc` (`7b55bf1` is the team's first Project 3 commit, which only adds the plan)
 Shared M1/M2 integration base: `d2005dd`
 Shared M3 integration merge: `588866d`
 Verified implementation parent: `3e37aba`
 Visual evidence commit: `59ab801`
 Teaser commit: `fcfaec3`
 M3 catalog walkthrough commit: `1272729`
-Final merge SHA: record after integration into the team default branch
+Final merge SHA: PR #6 merged `Sihao` into `main` as `094cd95` (PR #8 `6eca33e` followed); submitted commit `73675db`
 
 ## Honest status
 
@@ -38,10 +38,9 @@ Feiyang's M3 are merged into this branch. Therefore:
 - M0-WG synthetic fixtures verify the instrument only; participant outcome
   claim is **Not Verified**.
 
-Describe this branch as containing all four integrated milestone
-implementations. Do not describe the Project 3 release as complete until this
-branch is merged to the default branch and the required walkthrough and poster
-are recorded.
+Status: this branch, with all four integrated milestone implementations, was
+merged to `main` in PR #6 (`094cd95`). The walkthrough (`7fcc4df`) and poster
+(`be9f54c`, `7940f4a`) are committed.
 
 ## Implemented M4 delta
 
@@ -156,7 +155,8 @@ Run from `Project2` with Flutter 3.47.2 / Dart 3.13.2.
 
 Sihao's 116 presentation/E2E tests exceed the minimum of 14, and Feiyang's 27
 catalog tests exceed the minimum of 12. The merged suite also exceeds the team
-target of 100. A final rerun remains required on the default-branch merge SHA.
+target of 100. Final rerun on the submitted `main` commit `73675db`
+(2026-12-03): 674 passed, 0 failed, 0 skipped; coverage 4,117/4,428 lines.
 
 ## M0-WG instrument
 
@@ -264,15 +264,17 @@ authoritative grading evidence.
 
 ## Required final-release handoff
 
-1. Review and merge `Sihao` into the team default branch without rewriting the
-   milestone history.
-2. Rerun the complete Section 13 gate on the resulting default-branch SHA and
-   record that SHA in every owner's evidence file.
-3. Have Feiyang refresh `feiyang_m3.md`; its pre-merge status text still says
-   the production route is not wired, although PR #5 now wires it. It should
-   reference the M3 integration screenshot now stored under `evidence/media/`.
-4. Upload the finished poster PDF to Moodle and the shared poster folder with
-   the inherited and fork URLs. The poster, teaser, and walkthrough are linked
-   from the README.
+1. **Done** (`094cd95`). Review and merge `Sihao` into the team default branch
+   without rewriting the milestone history.
+2. **Done** (2026-12-03, on `73675db`). Rerun the complete Section 13 gate on
+   the resulting default-branch SHA and record that SHA in every owner's
+   evidence file.
+3. **Done** (2026-12-03). Have Feiyang refresh `feiyang_m3.md`; its pre-merge
+   status text still says the production route is not wired, although PR #5
+   now wires it. It should reference the M3 integration screenshot now stored
+   under `evidence/media/`.
+4. **Open; repository owner only.** Upload the finished poster PDF to Moodle
+   and the shared poster folder with the inherited and fork URLs. The poster,
+   teaser, and walkthrough are linked from the README.
 5. Keep the participant M0 claim **Not Verified** unless real participant
    trials are completed under the documented protocol.
