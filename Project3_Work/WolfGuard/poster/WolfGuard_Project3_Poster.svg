@@ -17,20 +17,20 @@
       .card { fill: #172540; stroke: #314669; stroke-width: 1.2; }
       .rule { stroke: #365276; stroke-width: 1; }
     </style>
-    <clipPath id="shotA"><rect x="284" y="177" width="240" height="132" rx="9"/></clipPath>
-    <clipPath id="shotB"><rect x="532" y="177" width="240" height="132" rx="9"/></clipPath>
-    <clipPath id="shotC"><rect x="284" y="333" width="240" height="132" rx="9"/></clipPath>
-    <clipPath id="shotD"><rect x="532" y="333" width="240" height="132" rx="9"/></clipPath>
+    <clipPath id="shotA"><rect x="284" y="211" width="240" height="110" rx="9"/></clipPath>
+    <clipPath id="shotB"><rect x="532" y="211" width="240" height="110" rx="9"/></clipPath>
+    <clipPath id="shotC"><rect x="284" y="342" width="240" height="110" rx="9"/></clipPath>
+    <clipPath id="shotD"><rect x="532" y="342" width="240" height="110" rx="9"/></clipPath>
   </defs>
 
   <rect width="1056" height="816" fill="#091426"/>
   <rect x="0" y="0" width="1056" height="96" fill="#d90429"/>
   <rect x="0" y="88" width="1056" height="8" fill="#00b4d8"/>
 
-  <text x="24" y="23" class="eyebrow">CSC 510 · PROJECT 3 · MAINTAIN · GROUP 7</text>
+  <text x="24" y="23" class="eyebrow">CSC 510 · PROJECT 3 · MAINTAIN · GROUP 12</text>
   <text x="24" y="66" class="title">WOLFGUARD</text>
   <text x="340" y="63" class="tagline">Fix the basket before the register.</text>
-  <text x="1032" y="27" text-anchor="end" class="body strong">Andy · Wenbo · Feiyang · Sihao</text>
+  <text x="1032" y="27" text-anchor="end" class="body strong">Andy Yu · Wenbo Li · Feiyang Zheng · Sihao Liu</text>
   <text x="1032" y="47" text-anchor="end" class="small">A four-milestone extension of inherited WolfBite</text>
   <text x="1032" y="66" text-anchor="end" class="small">Flutter · Dart · Firebase · fake Firestore evidence harnesses</text>
 
@@ -89,25 +89,25 @@
 
   <rect x="280" y="173" width="496" height="296" rx="12" class="card"/>
   <text x="292" y="191" class="eyebrow">BEFORE / AFTER — REAL APP CAPTURES, SYNTHETIC DATA</text>
-  <rect x="284" y="197" width="240" height="112" rx="9" fill="#ffffff" stroke="#52698d" stroke-width="2"/>
+  <text x="286" y="206" class="small strong">BEFORE REPAIR · blocked 1 · unknown 1</text>
+  <rect x="284" y="211" width="240" height="110" rx="9" fill="#ffffff" stroke="#52698d" stroke-width="2"/>
   <!-- Crop to the status card instead of shrinking the full browser viewport. -->
-  <image x="284" y="197" width="345.6" height="243.36" preserveAspectRatio="none"
+  <image x="284" y="211" width="345.6" height="243.36" preserveAspectRatio="none"
          clip-path="url(#shotA)" xlink:href="../evidence/media/m4_rehearsal.png"/>
-  <text x="291" y="304" class="tiny strong">BEFORE REPAIR · blocked 1 · unknown 1</text>
-  <rect x="532" y="197" width="240" height="112" rx="9" fill="#ffffff" stroke="#2ec4b6" stroke-width="2"/>
-  <image x="532" y="197" width="345.6" height="243.36" preserveAspectRatio="none"
+  <text x="534" y="206" class="small strong">AFTER APPLY · blocked 0 · unknown 0</text>
+  <rect x="532" y="211" width="240" height="110" rx="9" fill="#ffffff" stroke="#2ec4b6" stroke-width="2"/>
+  <image x="532" y="211" width="345.6" height="243.36" preserveAspectRatio="none"
          clip-path="url(#shotB)" xlink:href="../evidence/media/m4_rehearsal_after_apply.png"/>
-  <text x="539" y="304" class="tiny strong">AFTER APPLY · blocked 0 · unknown 0</text>
-  <rect x="284" y="333" width="240" height="112" rx="9" fill="#ffffff" stroke="#ffd166" stroke-width="2"/>
+  <text x="286" y="337" class="small strong">M1 · full-basket explanations and evidence</text>
+  <rect x="284" y="342" width="240" height="110" rx="9" fill="#ffffff" stroke="#ffd166" stroke-width="2"/>
   <!-- Focus on the self-paid explanation and the following blocked finding. -->
-  <image x="134" y="220.5" width="540" height="380.25" preserveAspectRatio="none"
+  <image x="134" y="229.5" width="540" height="380.25" preserveAspectRatio="none"
          clip-path="url(#shotC)" xlink:href="../evidence/media/m1_report.png"/>
-  <text x="291" y="461" class="tiny strong">M1 · full-basket explanations and evidence</text>
-  <rect x="532" y="333" width="240" height="112" rx="9" fill="#ffffff" stroke="#00b4d8" stroke-width="2"/>
+  <text x="534" y="337" class="small strong">M3 · exact UPC; package evidence stays unknown</text>
+  <rect x="532" y="342" width="240" height="110" rx="9" fill="#ffffff" stroke="#00b4d8" stroke-width="2"/>
   <!-- Focus on the replacement dialog and its honest evidence label. -->
-  <image x="412" y="327" width="480" height="237.75" preserveAspectRatio="none"
+  <image x="412" y="336" width="480" height="237.75" preserveAspectRatio="none"
          clip-path="url(#shotD)" xlink:href="../evidence/media/m3_catalog_candidate.png"/>
-  <text x="539" y="461" class="tiny strong">M3 · exact UPC; package evidence stays unknown</text>
 
   <rect x="280" y="479" width="496" height="134" rx="12" fill="#07111f" stroke="#2ec4b6" stroke-width="1.3"/>
   <text x="294" y="503" class="section">ENGINEERING EVIDENCE — SHOWN, NOT PROMISED</text>
@@ -126,7 +126,7 @@
   <text x="804" y="183" class="body">02 · Basket + demo allowances</text>
   <text x="804" y="204" class="body">03 · Nutrition + item checkout help</text>
   <text x="804" y="225" class="body">04 · 377 Flutter tests; M0 13/13</text>
-  <text x="804" y="246" class="tiny">Fork point: 7b55bf1 · old behavior preserved</text>
+  <text x="804" y="246" class="tiny">Inherited commit (fork point): fdd6efc · old behavior preserved</text>
 
   <rect x="790" y="266" width="246" height="184" rx="12" fill="#173952" stroke="#00b4d8" stroke-width="1.4"/>
   <text x="804" y="289" class="section">NOW · FOUR MAJOR MILESTONES</text>
