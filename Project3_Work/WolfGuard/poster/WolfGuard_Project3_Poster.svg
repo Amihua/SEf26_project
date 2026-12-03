@@ -129,7 +129,7 @@
   <text x="804" y="246" class="tiny">Inherited commit (fork point): fdd6efc · old behavior preserved</text>
 
   <rect x="790" y="266" width="246" height="184" rx="12" fill="#173952" stroke="#00b4d8" stroke-width="1.4"/>
-  <text x="804" y="289" class="section">NOW · FOUR MAJOR MILESTONES</text>
+  <text x="804" y="289" class="section" style="font-size: 11.5px">NOW · FOUR MAJOR MILESTONES</text>
   <line x1="804" y1="297" x2="1022" y2="297" class="rule"/>
   <text x="804" y="318" class="body"><tspan class="strong">M1</tspan> · Whole-basket preflight</text>
   <text x="804" y="339" class="body"><tspan class="strong">M2</tspan> · Preview / cancel / atomic apply</text>
@@ -140,7 +140,7 @@
   <text x="804" y="433" class="small">297-test delta · 92.98% coverage · analyzer 0</text>
 
   <rect x="790" y="460" width="246" height="153" rx="12" class="card"/>
-  <text x="804" y="483" class="section">FUTURE · NEXT VALIDATED STEP</text>
+  <text x="804" y="483" class="section" style="font-size: 11.5px">FUTURE · NEXT VALIDATED STEP</text>
   <line x1="804" y1="491" x2="1022" y2="491" class="rule"/>
   <text x="804" y="512" class="body">01 · Consented participant pilot</text>
   <text x="804" y="533" class="body">02 · Verified package-size source</text>
