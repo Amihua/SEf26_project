@@ -125,7 +125,7 @@ The submission-ready poster is stored at
 properties and checks:
 
 - one page, US Letter landscape (`792.737 × 612.737` points);
-- Group 7 and all four member names;
+- Group 12 and all four members' full names;
 - mission, stakeholders, tech stack, Before/Now/Future milestones, four real
   app captures cropped to readable feature close-ups, exact test/M0 evidence,
   limitations, and both repository URLs;
