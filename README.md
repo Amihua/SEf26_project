@@ -19,9 +19,9 @@
 </p>
 
 [![DOI](https://zenodo.org/badge/1343158445.svg)](https://doi.org/10.5281/zenodo.23523951)
-[![Flutter CI](https://github.com/closeabigaile/SEf26_project/actions/workflows/flutter-ci.yml/badge.svg?branch=main&event=push)](https://github.com/closeabigaile/SEf26_project/actions/workflows/flutter-ci.yml?query=branch%3Amain)
+[![Flutter CI](https://github.com/Amihua/SEf26_project/actions/workflows/flutter-ci.yml/badge.svg?branch=main&event=push)](https://github.com/Amihua/SEf26_project/actions/workflows/flutter-ci.yml?query=branch%3Amain)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](Project2/LICENSE.md)
-[![Dart API](https://img.shields.io/badge/Dart-API%20docs-0175C2?logo=dart&logoColor=white)](https://closeabigaile.github.io/SEf26_project/)
+[![Dart API](https://img.shields.io/badge/Dart-API%20docs%20%28inherited%20Project%202%29-0175C2?logo=dart&logoColor=white)](https://closeabigaile.github.io/SEf26_project/)
 
 ## About
 
@@ -58,7 +58,7 @@ corresponding **Project*_Work/** directories.
 Requires Flutter 3.47.2, Git, and Chrome or a configured mobile device.
 
 ~~~bash
-git clone https://github.com/closeabigaile/SEf26_project.git
+git clone https://github.com/Amihua/SEf26_project.git
 cd SEf26_project/Project2
 flutter pub get
 flutter run -d chrome
@@ -90,7 +90,7 @@ See [Testing WolfBite](Project2/docs/TESTING.md) for CI checks and known gaps.
 - [User Guide](USER_GUIDE.md)
 - [Installation Guide](INSTALL.md)
 - [Testing](Project2/docs/TESTING.md)
-- [Dart API Documentation](https://closeabigaile.github.io/SEf26_project/)
+- [Dart API Documentation (inherited Project 2; not built from WolfGuard code)](https://closeabigaile.github.io/SEf26_project/)
 - [Third-Party Libraries](THIRD_PARTY_LIBRARIES.md)
 - [APL Import Guide](Project2/FIREBASE_UPLOAD.md)
 - [Contributing Guidelines](Project2/CONTRIBUTING.md)
@@ -121,7 +121,7 @@ Dependency versions are recorded in
 Licensed under the [MIT License](Project2/LICENSE.md).
 
 Report questions and bugs through
-[GitHub Issues](https://github.com/closeabigaile/SEf26_project/issues).
+[GitHub Issues](https://github.com/Amihua/SEf26_project/issues).
 
 <p align="center">
   <sub>Built with Flutter · Powered by Firebase</sub>
