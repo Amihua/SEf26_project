@@ -110,8 +110,9 @@ Dependency versions are recorded in
 
 ## Team
 
-- **Project 3 — WolfGuard:** Andy, Wenbo, Feiyang, and Sihao
-- **Project 2 — Team 7:** Abigail Close, Aditya Mahajan, Satwi Shah, and
+- **Project 3 — WolfGuard, Group 12:** Andy Yu, Wenbo Li, Feiyang Zheng, and
+  Sihao Liu
+- **Project 2 — Group 7:** Abigail Close, Aditya Mahajan, Satwi Shah, and
   Supreme Constantine
 - **Previous contributors:** Jacob Phillips, Aarya Rajoju, Aadya Maurya,
   Galav Sharma, Janelle Correia, Group 1, and other CSC 510 contributors
