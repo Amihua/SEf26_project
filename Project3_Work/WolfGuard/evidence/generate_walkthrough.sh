@@ -16,7 +16,7 @@ gst-launch-1.0 -q -e \
     textoverlay text="WOLFGUARD · PROJECT 3 DELTA WALKTHROUGH" \
       valignment=top halignment=center font-desc="Sans Bold 14" \
       shaded-background=true ypad=12 ! \
-    textoverlay text="Inherited WolfBite, extended—not rewritten · Group 7" \
+    textoverlay text="Inherited WolfBite, extended—not rewritten · Group 12" \
       valignment=bottom halignment=center font-desc="Sans 10" \
       shaded-background=true ypad=12 ! queue ! walk. \
   filesrc location="${media_dir}/m4_rehearsal.png" ! pngdec ! \

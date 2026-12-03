@@ -3,6 +3,7 @@
 **Owner:** Wenbo Li
 **Milestone:** M2, confirmed multi-action repair plan
 **Branch:** `p3/wenbo-repair`, cut from the integration branch `Sihao`
+**Final merge SHA:** PR #4 merged into `Sihao` as `d2005dd`; reached `main` in PR #6 (`094cd95`)
 
 ---
 
@@ -251,12 +252,12 @@ Against the six-point rule in section 4:
 
 | Requirement | Status |
 | --- | --- |
-| 1. User-visible behaviour | Planner and applier complete; the sheet that shows them is M4 |
+| 1. User-visible behaviour | Done; the M4 sheet runs this planner and applier on the live basket (Sihao's `c01e080`) |
 | 2. Passing owned tests | Done, 72 tests |
 | 3. No analyzer or formatter failures | Done |
-| 4. One screenshot or short clip | Pending the M4 sheet wiring to these implementations |
+| 4. One screenshot or short clip | Done: [`media/m2_repair_preview.png`](media/m2_repair_preview.png) (`59ab801`) |
 | 5. Evidence note | This file |
-| 6. Merged commit on the team's branch | Pending review |
+| 6. Merged commit on the team's branch | Done: PR #4 merged into `Sihao` as `d2005dd`; reached `main` in PR #6 (`094cd95`) |
 
 ---
 

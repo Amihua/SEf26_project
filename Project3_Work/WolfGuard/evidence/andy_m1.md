@@ -3,7 +3,7 @@
 Evidence date: 2026-11-26 (America/New_York)
 Branch: `p3/andy-preflight` (stacked on `p3/andy-contract`)
 Base: `Sihao` @ `5685898` (same tree as `main` @ `9d52e18`)
-Final merge SHA: record after integration into the team default branch
+Final merge SHA: PR #3 merged into `Sihao` as `b10be31`; reached `main` in PR #6 (`094cd95`)
 
 ## Honest status
 
@@ -11,11 +11,10 @@ Final merge SHA: record after integration into the team default branch
   deterministic preflight engine, the `AppState` request builder, the
   synthetic scenario fixture (including M0-WG trial baskets `WG-S1` and
   `WG-S2`), and 75 new engine tests.
-- **Not yet user-visible:** Sihao's presentation layer still renders its own
-  presentation fixtures. M1 becomes visible once the production adapter maps
-  `PreflightReport` into `WolfGuardReportViewData` (Sihao's handoff step 1).
-  Until that merges, the milestone is **not done** under plan Section 4, and
-  no screenshot or clip is claimed here.
+- **User-visible:** the production adapter now maps `PreflightReport` into
+  `WolfGuardReportViewData` (Sihao's `c923134`, `b1c3d06`, and `a47812d`, on
+  `main` through PR #6 `094cd95`). Screenshot:
+  [`media/m1_report.png`](media/m1_report.png) (`59ab801`).
 - The engine reads only application-managed allowances and supplied catalog
   evidence. It does not query an eWIC account and does not guarantee checkout
   acceptance.

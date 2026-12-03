@@ -1281,15 +1281,15 @@ shared poster folder.
 
 WolfGuard is complete only when:
 
-- [ ] Adoption baseline and final SHA are recorded.
-- [ ] All four milestones are merged and independently visible.
+- [x] Adoption baseline and final SHA are recorded.
+- [x] All four milestones are merged and independently visible.
 - [x] File ownership rules were followed or exceptions documented.
 - [x] At least 60 new Dart tests pass.
 - [x] All inherited tests/checks pass.
 - [x] Inherited M0 still runs and is reported.
 - [x] M0-WG instrument has validation tests plus passing/failing fixtures.
 - [x] Participant M0 evidence is either reported honestly or marked Not Verified.
-- [ ] Release web build succeeds from a clean merged worktree.
+- [x] Release web build succeeds from a clean merged worktree.
 - [ ] Normal live flow and offline rehearsal both run.
 - [x] 12–30 second teaser is at the top of README.
 - [x] 2–5 minute delta walkthrough is linked from README.
@@ -1352,3 +1352,4 @@ language must be written into the decision log below.
 | Date | Decision | Reason | Approved by |
 | --- | --- | --- | --- |
 | 2026-11-25 | Adopt WolfGuard as the Project 3 delta with four worktree-isolated milestones. | Five-day scope reuses the inherited product while creating a visible basket-level workflow. | Pending team sign-off |
+| 2026-12-03 | Post-submission correction pass on documentation and poster only: Group 12 and full names, inherited commit `fdd6efc` as the fork point, README links to the `Amihua` fork, restored demo links, stale evidence status lines. Section 16 ticks above are backed by a full gate run on `73675db` and the merge history. | A review after submission found errors a tutor would read during the live demo. No source or test file changed. | Pending team review (post-submission corrections PR) |
